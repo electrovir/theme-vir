@@ -103,7 +103,7 @@ export default {
                         },
                         "value": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vir-red-foreground-small-body-fg, var(--vira-red-1000, #43130D))",
+                            "cssText": "var(--vir-red-foreground-small-body-fg, var(--vira-red-900, #611710))",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -111,7 +111,7 @@ export default {
                             ]
                         },
                         "syntax": "*",
-                        "default": "var(--vira-red-1000, #43130D)"
+                        "default": "var(--vira-red-900, #611710)"
                     },
                     "background": {
                         "name": {
@@ -133,7 +133,7 @@ export default {
                     "init": {
                         "foreground": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-1000, #43130D)",
+                            "cssText": "var(--vira-red-900, #611710)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -154,7 +154,7 @@ export default {
                         },
                         "value": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vir-red-foreground-body-fg, var(--vira-red-750, #9E231D))",
+                            "cssText": "var(--vir-red-foreground-body-fg, var(--vira-red-700, #BB2520))",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -162,7 +162,7 @@ export default {
                             ]
                         },
                         "syntax": "*",
-                        "default": "var(--vira-red-750, #9E231D)"
+                        "default": "var(--vira-red-700, #BB2520)"
                     },
                     "background": {
                         "name": {
@@ -184,7 +184,7 @@ export default {
                     "init": {
                         "foreground": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-750, #9E231D)",
+                            "cssText": "var(--vira-red-700, #BB2520)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -205,7 +205,7 @@ export default {
                         },
                         "value": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vir-red-foreground-non-body-fg, var(--vira-red-650, #D02C27))",
+                            "cssText": "var(--vir-red-foreground-non-body-fg, var(--vira-red-600, #E2322C))",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -213,7 +213,7 @@ export default {
                             ]
                         },
                         "syntax": "*",
-                        "default": "var(--vira-red-650, #D02C27)"
+                        "default": "var(--vira-red-600, #E2322C)"
                     },
                     "background": {
                         "name": {
@@ -235,7 +235,7 @@ export default {
                     "init": {
                         "foreground": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-650, #D02C27)",
+                            "cssText": "var(--vira-red-600, #E2322C)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -358,7 +358,7 @@ export default {
                         },
                         "value": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vir-red-foreground-decoration-fg, var(--vira-red-350, #FFC1B8))",
+                            "cssText": "var(--vir-red-foreground-decoration-fg, var(--vira-red-300, #FFD1CB))",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -366,7 +366,7 @@ export default {
                             ]
                         },
                         "syntax": "*",
-                        "default": "var(--vira-red-350, #FFC1B8)"
+                        "default": "var(--vira-red-300, #FFD1CB)"
                     },
                     "background": {
                         "name": {
@@ -388,7 +388,7 @@ export default {
                     "init": {
                         "foreground": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-350, #FFC1B8)",
+                            "cssText": "var(--vira-red-300, #FFD1CB)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -409,7 +409,7 @@ export default {
                         },
                         "value": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vir-red-foreground-invisible-fg, var(--vira-red-250, #FFDCD8))",
+                            "cssText": "var(--vir-red-foreground-invisible-fg, var(--vira-red-200, #FFE4E1))",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -417,7 +417,7 @@ export default {
                             ]
                         },
                         "syntax": "*",
-                        "default": "var(--vira-red-250, #FFDCD8)"
+                        "default": "var(--vira-red-200, #FFE4E1)"
                     },
                     "background": {
                         "name": {
@@ -439,7 +439,7 @@ export default {
                     "init": {
                         "foreground": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-250, #FFDCD8)",
+                            "cssText": "var(--vira-red-200, #FFE4E1)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -579,7 +579,7 @@ export default {
                         },
                         "value": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vir-red-behind-bg-small-body-bg, var(--vira-red-1000, #43130D))",
+                            "cssText": "var(--vir-red-behind-bg-small-body-bg, var(--vira-red-800, #82211A))",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -587,7 +587,7 @@ export default {
                             ]
                         },
                         "syntax": "*",
-                        "default": "var(--vira-red-1000, #43130D)"
+                        "default": "var(--vira-red-800, #82211A)"
                     },
                     "init": {
                         "foreground": {
@@ -595,7 +595,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-1000, #43130D)",
+                            "cssText": "var(--vira-red-800, #82211A)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -681,7 +681,7 @@ export default {
                         },
                         "value": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vir-red-behind-bg-non-body-bg, var(--vira-red-600, #E2322C))",
+                            "cssText": "var(--vir-red-behind-bg-non-body-bg, var(--vira-red-500, #FF564A))",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -689,7 +689,7 @@ export default {
                             ]
                         },
                         "syntax": "*",
-                        "default": "var(--vira-red-600, #E2322C)"
+                        "default": "var(--vira-red-500, #FF564A)"
                     },
                     "init": {
                         "foreground": {
@@ -697,7 +697,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-600, #E2322C)",
+                            "cssText": "var(--vira-red-500, #FF564A)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -834,7 +834,7 @@ export default {
                         },
                         "value": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vir-red-behind-bg-decoration-bg, var(--vira-red-350, #FFC1B8))",
+                            "cssText": "var(--vir-red-behind-bg-decoration-bg, var(--vira-red-300, #FFD1CB))",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -842,7 +842,7 @@ export default {
                             ]
                         },
                         "syntax": "*",
-                        "default": "var(--vira-red-350, #FFC1B8)"
+                        "default": "var(--vira-red-300, #FFD1CB)"
                     },
                     "init": {
                         "foreground": {
@@ -850,7 +850,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-350, #FFC1B8)",
+                            "cssText": "var(--vira-red-300, #FFD1CB)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -1038,7 +1038,7 @@ export default {
                         },
                         "value": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vir-red-behind-fg-small-body-bg, var(--vira-red-250, #FFDCD8))",
+                            "cssText": "var(--vir-red-behind-fg-small-body-bg, var(--vira-red-200, #FFE4E1))",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -1046,7 +1046,7 @@ export default {
                             ]
                         },
                         "syntax": "*",
-                        "default": "var(--vira-red-250, #FFDCD8)"
+                        "default": "var(--vira-red-200, #FFE4E1)"
                     },
                     "init": {
                         "foreground": {
@@ -1054,7 +1054,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-250, #FFDCD8)",
+                            "cssText": "var(--vira-red-200, #FFE4E1)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -1089,7 +1089,7 @@ export default {
                         },
                         "value": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vir-red-behind-fg-body-bg, var(--vira-red-350, #FFC1B8))",
+                            "cssText": "var(--vir-red-behind-fg-body-bg, var(--vira-red-300, #FFD1CB))",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -1097,7 +1097,7 @@ export default {
                             ]
                         },
                         "syntax": "*",
-                        "default": "var(--vira-red-350, #FFC1B8)"
+                        "default": "var(--vira-red-300, #FFD1CB)"
                     },
                     "init": {
                         "foreground": {
@@ -1105,7 +1105,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-350, #FFC1B8)",
+                            "cssText": "var(--vira-red-300, #FFD1CB)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -1242,7 +1242,7 @@ export default {
                         },
                         "value": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vir-red-behind-fg-placeholder-bg, var(--vira-red-650, #D02C27))",
+                            "cssText": "var(--vir-red-behind-fg-placeholder-bg, var(--vira-red-600, #E2322C))",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -1250,7 +1250,7 @@ export default {
                             ]
                         },
                         "syntax": "*",
-                        "default": "var(--vira-red-650, #D02C27)"
+                        "default": "var(--vira-red-600, #E2322C)"
                     },
                     "init": {
                         "foreground": {
@@ -1258,7 +1258,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-650, #D02C27)",
+                            "cssText": "var(--vira-red-600, #E2322C)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -1293,7 +1293,7 @@ export default {
                         },
                         "value": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vir-red-behind-fg-decoration-bg, var(--vira-red-750, #9E231D))",
+                            "cssText": "var(--vir-red-behind-fg-decoration-bg, var(--vira-red-700, #BB2520))",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -1301,7 +1301,7 @@ export default {
                             ]
                         },
                         "syntax": "*",
-                        "default": "var(--vira-red-750, #9E231D)"
+                        "default": "var(--vira-red-700, #BB2520)"
                     },
                     "init": {
                         "foreground": {
@@ -1309,7 +1309,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-750, #9E231D)",
+                            "cssText": "var(--vira-red-700, #BB2520)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -1344,7 +1344,7 @@ export default {
                         },
                         "value": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vir-red-behind-fg-invisible-bg, var(--vira-red-1000, #43130D))",
+                            "cssText": "var(--vir-red-behind-fg-invisible-bg, var(--vira-red-900, #611710))",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -1352,7 +1352,7 @@ export default {
                             ]
                         },
                         "syntax": "*",
-                        "default": "var(--vira-red-1000, #43130D)"
+                        "default": "var(--vira-red-900, #611710)"
                     },
                     "init": {
                         "foreground": {
@@ -1360,7 +1360,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-1000, #43130D)",
+                            "cssText": "var(--vira-red-900, #611710)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -1560,7 +1560,7 @@ export default {
                         },
                         "value": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vir-red-on-self-body-bg, var(--vira-red-250, #FFDCD8))",
+                            "cssText": "var(--vir-red-on-self-body-bg, var(--vira-red-200, #FFE4E1))",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -1568,7 +1568,7 @@ export default {
                             ]
                         },
                         "syntax": "*",
-                        "default": "var(--vira-red-250, #FFDCD8)"
+                        "default": "var(--vira-red-200, #FFE4E1)"
                     },
                     "init": {
                         "foreground": {
@@ -1582,7 +1582,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-250, #FFDCD8)",
+                            "cssText": "var(--vira-red-200, #FFE4E1)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -1617,7 +1617,7 @@ export default {
                         },
                         "value": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vir-red-on-self-non-body-bg, var(--vira-red-350, #FFC1B8))",
+                            "cssText": "var(--vir-red-on-self-non-body-bg, var(--vira-red-300, #FFD1CB))",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -1625,7 +1625,7 @@ export default {
                             ]
                         },
                         "syntax": "*",
-                        "default": "var(--vira-red-350, #FFC1B8)"
+                        "default": "var(--vira-red-300, #FFD1CB)"
                     },
                     "init": {
                         "foreground": {
@@ -1639,7 +1639,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-350, #FFC1B8)",
+                            "cssText": "var(--vira-red-300, #FFD1CB)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -1674,7 +1674,7 @@ export default {
                         },
                         "value": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vir-red-on-self-header-bg, var(--vira-red-450, #FF8274))",
+                            "cssText": "var(--vir-red-on-self-header-bg, var(--vira-red-400, #FFA79B))",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -1682,7 +1682,7 @@ export default {
                             ]
                         },
                         "syntax": "*",
-                        "default": "var(--vira-red-450, #FF8274)"
+                        "default": "var(--vira-red-400, #FFA79B)"
                     },
                     "init": {
                         "foreground": {
@@ -1696,7 +1696,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-450, #FF8274)",
+                            "cssText": "var(--vira-red-400, #FFA79B)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -1788,7 +1788,7 @@ export default {
                         },
                         "value": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vir-red-on-self-decoration-bg, var(--vira-red-650, #D02C27))",
+                            "cssText": "var(--vir-red-on-self-decoration-bg, var(--vira-red-600, #E2322C))",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -1796,7 +1796,7 @@ export default {
                             ]
                         },
                         "syntax": "*",
-                        "default": "var(--vira-red-650, #D02C27)"
+                        "default": "var(--vira-red-600, #E2322C)"
                     },
                     "init": {
                         "foreground": {
@@ -1810,7 +1810,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-650, #D02C27)",
+                            "cssText": "var(--vira-red-600, #E2322C)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -1845,7 +1845,7 @@ export default {
                         },
                         "value": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vir-red-on-self-invisible-bg, var(--vira-red-1000, #43130D))",
+                            "cssText": "var(--vir-red-on-self-invisible-bg, var(--vira-red-800, #82211A))",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -1853,7 +1853,7 @@ export default {
                             ]
                         },
                         "syntax": "*",
-                        "default": "var(--vira-red-1000, #43130D)"
+                        "default": "var(--vira-red-800, #82211A)"
                     },
                     "init": {
                         "foreground": {
@@ -1867,7 +1867,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-1000, #43130D)",
+                            "cssText": "var(--vira-red-800, #82211A)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -2054,7 +2054,7 @@ export default {
                         },
                         "value": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vir-red-foreground-small-body-inverse-bg, var(--vir-red-foreground-small-body-fg, var(--vira-red-1000, #43130D)))",
+                            "cssText": "var(--vir-red-foreground-small-body-inverse-bg, var(--vir-red-foreground-small-body-fg, var(--vira-red-900, #611710)))",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -2062,12 +2062,12 @@ export default {
                             ]
                         },
                         "syntax": "*",
-                        "default": "var(--vir-red-foreground-small-body-fg, var(--vira-red-1000, #43130D))"
+                        "default": "var(--vir-red-foreground-small-body-fg, var(--vira-red-900, #611710))"
                     },
                     "init": {
                         "foreground": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-1000, #43130D)",
+                            "cssText": "var(--vira-red-900, #611710)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -2105,7 +2105,7 @@ export default {
                         },
                         "value": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vir-red-foreground-body-inverse-bg, var(--vir-red-foreground-body-fg, var(--vira-red-750, #9E231D)))",
+                            "cssText": "var(--vir-red-foreground-body-inverse-bg, var(--vir-red-foreground-body-fg, var(--vira-red-700, #BB2520)))",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -2113,12 +2113,12 @@ export default {
                             ]
                         },
                         "syntax": "*",
-                        "default": "var(--vir-red-foreground-body-fg, var(--vira-red-750, #9E231D))"
+                        "default": "var(--vir-red-foreground-body-fg, var(--vira-red-700, #BB2520))"
                     },
                     "init": {
                         "foreground": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-750, #9E231D)",
+                            "cssText": "var(--vira-red-700, #BB2520)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -2156,7 +2156,7 @@ export default {
                         },
                         "value": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vir-red-foreground-non-body-inverse-bg, var(--vir-red-foreground-non-body-fg, var(--vira-red-650, #D02C27)))",
+                            "cssText": "var(--vir-red-foreground-non-body-inverse-bg, var(--vir-red-foreground-non-body-fg, var(--vira-red-600, #E2322C)))",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -2164,12 +2164,12 @@ export default {
                             ]
                         },
                         "syntax": "*",
-                        "default": "var(--vir-red-foreground-non-body-fg, var(--vira-red-650, #D02C27))"
+                        "default": "var(--vir-red-foreground-non-body-fg, var(--vira-red-600, #E2322C))"
                     },
                     "init": {
                         "foreground": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-650, #D02C27)",
+                            "cssText": "var(--vira-red-600, #E2322C)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -2309,7 +2309,7 @@ export default {
                         },
                         "value": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vir-red-foreground-decoration-inverse-bg, var(--vir-red-foreground-decoration-fg, var(--vira-red-350, #FFC1B8)))",
+                            "cssText": "var(--vir-red-foreground-decoration-inverse-bg, var(--vir-red-foreground-decoration-fg, var(--vira-red-300, #FFD1CB)))",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -2317,12 +2317,12 @@ export default {
                             ]
                         },
                         "syntax": "*",
-                        "default": "var(--vir-red-foreground-decoration-fg, var(--vira-red-350, #FFC1B8))"
+                        "default": "var(--vir-red-foreground-decoration-fg, var(--vira-red-300, #FFD1CB))"
                     },
                     "init": {
                         "foreground": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-350, #FFC1B8)",
+                            "cssText": "var(--vira-red-300, #FFD1CB)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -2360,7 +2360,7 @@ export default {
                         },
                         "value": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vir-red-foreground-invisible-inverse-bg, var(--vir-red-foreground-invisible-fg, var(--vira-red-250, #FFDCD8)))",
+                            "cssText": "var(--vir-red-foreground-invisible-inverse-bg, var(--vir-red-foreground-invisible-fg, var(--vira-red-200, #FFE4E1)))",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -2368,12 +2368,12 @@ export default {
                             ]
                         },
                         "syntax": "*",
-                        "default": "var(--vir-red-foreground-invisible-fg, var(--vira-red-250, #FFDCD8))"
+                        "default": "var(--vir-red-foreground-invisible-fg, var(--vira-red-200, #FFE4E1))"
                     },
                     "init": {
                         "foreground": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-250, #FFDCD8)",
+                            "cssText": "var(--vira-red-200, #FFE4E1)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -2496,7 +2496,7 @@ export default {
                         },
                         "value": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vir-red-behind-bg-small-body-inverse-fg, var(--vir-red-behind-bg-small-body-bg, var(--vira-red-1000, #43130D)))",
+                            "cssText": "var(--vir-red-behind-bg-small-body-inverse-fg, var(--vir-red-behind-bg-small-body-bg, var(--vira-red-800, #82211A)))",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -2504,7 +2504,7 @@ export default {
                             ]
                         },
                         "syntax": "*",
-                        "default": "var(--vir-red-behind-bg-small-body-bg, var(--vira-red-1000, #43130D))"
+                        "default": "var(--vir-red-behind-bg-small-body-bg, var(--vira-red-800, #82211A))"
                     },
                     "background": {
                         "name": {
@@ -2529,7 +2529,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-1000, #43130D)",
+                            "cssText": "var(--vira-red-800, #82211A)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -2598,7 +2598,7 @@ export default {
                         },
                         "value": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vir-red-behind-bg-non-body-inverse-fg, var(--vir-red-behind-bg-non-body-bg, var(--vira-red-600, #E2322C)))",
+                            "cssText": "var(--vir-red-behind-bg-non-body-inverse-fg, var(--vir-red-behind-bg-non-body-bg, var(--vira-red-500, #FF564A)))",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -2606,7 +2606,7 @@ export default {
                             ]
                         },
                         "syntax": "*",
-                        "default": "var(--vir-red-behind-bg-non-body-bg, var(--vira-red-600, #E2322C))"
+                        "default": "var(--vir-red-behind-bg-non-body-bg, var(--vira-red-500, #FF564A))"
                     },
                     "background": {
                         "name": {
@@ -2631,7 +2631,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-600, #E2322C)",
+                            "cssText": "var(--vira-red-500, #FF564A)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -2751,7 +2751,7 @@ export default {
                         },
                         "value": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vir-red-behind-bg-decoration-inverse-fg, var(--vir-red-behind-bg-decoration-bg, var(--vira-red-350, #FFC1B8)))",
+                            "cssText": "var(--vir-red-behind-bg-decoration-inverse-fg, var(--vir-red-behind-bg-decoration-bg, var(--vira-red-300, #FFD1CB)))",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -2759,7 +2759,7 @@ export default {
                             ]
                         },
                         "syntax": "*",
-                        "default": "var(--vir-red-behind-bg-decoration-bg, var(--vira-red-350, #FFC1B8))"
+                        "default": "var(--vir-red-behind-bg-decoration-bg, var(--vira-red-300, #FFD1CB))"
                     },
                     "background": {
                         "name": {
@@ -2784,7 +2784,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-350, #FFC1B8)",
+                            "cssText": "var(--vira-red-300, #FFD1CB)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -2955,7 +2955,7 @@ export default {
                         },
                         "value": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vir-red-behind-fg-small-body-inverse-fg, var(--vir-red-behind-fg-small-body-bg, var(--vira-red-250, #FFDCD8)))",
+                            "cssText": "var(--vir-red-behind-fg-small-body-inverse-fg, var(--vir-red-behind-fg-small-body-bg, var(--vira-red-200, #FFE4E1)))",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -2963,7 +2963,7 @@ export default {
                             ]
                         },
                         "syntax": "*",
-                        "default": "var(--vir-red-behind-fg-small-body-bg, var(--vira-red-250, #FFDCD8))"
+                        "default": "var(--vir-red-behind-fg-small-body-bg, var(--vira-red-200, #FFE4E1))"
                     },
                     "background": {
                         "name": {
@@ -2988,7 +2988,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-250, #FFDCD8)",
+                            "cssText": "var(--vira-red-200, #FFE4E1)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -3006,7 +3006,7 @@ export default {
                         },
                         "value": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vir-red-behind-fg-body-inverse-fg, var(--vir-red-behind-fg-body-bg, var(--vira-red-350, #FFC1B8)))",
+                            "cssText": "var(--vir-red-behind-fg-body-inverse-fg, var(--vir-red-behind-fg-body-bg, var(--vira-red-300, #FFD1CB)))",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -3014,7 +3014,7 @@ export default {
                             ]
                         },
                         "syntax": "*",
-                        "default": "var(--vir-red-behind-fg-body-bg, var(--vira-red-350, #FFC1B8))"
+                        "default": "var(--vir-red-behind-fg-body-bg, var(--vira-red-300, #FFD1CB))"
                     },
                     "background": {
                         "name": {
@@ -3039,7 +3039,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-350, #FFC1B8)",
+                            "cssText": "var(--vira-red-300, #FFD1CB)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -3159,7 +3159,7 @@ export default {
                         },
                         "value": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vir-red-behind-fg-placeholder-inverse-fg, var(--vir-red-behind-fg-placeholder-bg, var(--vira-red-650, #D02C27)))",
+                            "cssText": "var(--vir-red-behind-fg-placeholder-inverse-fg, var(--vir-red-behind-fg-placeholder-bg, var(--vira-red-600, #E2322C)))",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -3167,7 +3167,7 @@ export default {
                             ]
                         },
                         "syntax": "*",
-                        "default": "var(--vir-red-behind-fg-placeholder-bg, var(--vira-red-650, #D02C27))"
+                        "default": "var(--vir-red-behind-fg-placeholder-bg, var(--vira-red-600, #E2322C))"
                     },
                     "background": {
                         "name": {
@@ -3192,7 +3192,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-650, #D02C27)",
+                            "cssText": "var(--vira-red-600, #E2322C)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -3210,7 +3210,7 @@ export default {
                         },
                         "value": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vir-red-behind-fg-decoration-inverse-fg, var(--vir-red-behind-fg-decoration-bg, var(--vira-red-750, #9E231D)))",
+                            "cssText": "var(--vir-red-behind-fg-decoration-inverse-fg, var(--vir-red-behind-fg-decoration-bg, var(--vira-red-700, #BB2520)))",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -3218,7 +3218,7 @@ export default {
                             ]
                         },
                         "syntax": "*",
-                        "default": "var(--vir-red-behind-fg-decoration-bg, var(--vira-red-750, #9E231D))"
+                        "default": "var(--vir-red-behind-fg-decoration-bg, var(--vira-red-700, #BB2520))"
                     },
                     "background": {
                         "name": {
@@ -3243,7 +3243,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-750, #9E231D)",
+                            "cssText": "var(--vira-red-700, #BB2520)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -3261,7 +3261,7 @@ export default {
                         },
                         "value": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vir-red-behind-fg-invisible-inverse-fg, var(--vir-red-behind-fg-invisible-bg, var(--vira-red-1000, #43130D)))",
+                            "cssText": "var(--vir-red-behind-fg-invisible-inverse-fg, var(--vir-red-behind-fg-invisible-bg, var(--vira-red-900, #611710)))",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -3269,7 +3269,7 @@ export default {
                             ]
                         },
                         "syntax": "*",
-                        "default": "var(--vir-red-behind-fg-invisible-bg, var(--vira-red-1000, #43130D))"
+                        "default": "var(--vir-red-behind-fg-invisible-bg, var(--vira-red-900, #611710))"
                     },
                     "background": {
                         "name": {
@@ -3294,7 +3294,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-1000, #43130D)",
+                            "cssText": "var(--vira-red-900, #611710)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -3477,7 +3477,7 @@ export default {
                         },
                         "value": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vir-red-on-self-body-inverse-fg, var(--vir-red-on-self-body-bg, var(--vira-red-250, #FFDCD8)))",
+                            "cssText": "var(--vir-red-on-self-body-inverse-fg, var(--vir-red-on-self-body-bg, var(--vira-red-200, #FFE4E1)))",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -3485,7 +3485,7 @@ export default {
                             ]
                         },
                         "syntax": "*",
-                        "default": "var(--vir-red-on-self-body-bg, var(--vira-red-250, #FFDCD8))"
+                        "default": "var(--vir-red-on-self-body-bg, var(--vira-red-200, #FFE4E1))"
                     },
                     "background": {
                         "name": {
@@ -3516,7 +3516,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-250, #FFDCD8)",
+                            "cssText": "var(--vira-red-200, #FFE4E1)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -3534,7 +3534,7 @@ export default {
                         },
                         "value": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vir-red-on-self-non-body-inverse-fg, var(--vir-red-on-self-non-body-bg, var(--vira-red-350, #FFC1B8)))",
+                            "cssText": "var(--vir-red-on-self-non-body-inverse-fg, var(--vir-red-on-self-non-body-bg, var(--vira-red-300, #FFD1CB)))",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -3542,7 +3542,7 @@ export default {
                             ]
                         },
                         "syntax": "*",
-                        "default": "var(--vir-red-on-self-non-body-bg, var(--vira-red-350, #FFC1B8))"
+                        "default": "var(--vir-red-on-self-non-body-bg, var(--vira-red-300, #FFD1CB))"
                     },
                     "background": {
                         "name": {
@@ -3573,7 +3573,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-350, #FFC1B8)",
+                            "cssText": "var(--vira-red-300, #FFD1CB)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -3591,7 +3591,7 @@ export default {
                         },
                         "value": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vir-red-on-self-header-inverse-fg, var(--vir-red-on-self-header-bg, var(--vira-red-450, #FF8274)))",
+                            "cssText": "var(--vir-red-on-self-header-inverse-fg, var(--vir-red-on-self-header-bg, var(--vira-red-400, #FFA79B)))",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -3599,7 +3599,7 @@ export default {
                             ]
                         },
                         "syntax": "*",
-                        "default": "var(--vir-red-on-self-header-bg, var(--vira-red-450, #FF8274))"
+                        "default": "var(--vir-red-on-self-header-bg, var(--vira-red-400, #FFA79B))"
                     },
                     "background": {
                         "name": {
@@ -3630,7 +3630,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-450, #FF8274)",
+                            "cssText": "var(--vira-red-400, #FFA79B)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -3705,7 +3705,7 @@ export default {
                         },
                         "value": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vir-red-on-self-decoration-inverse-fg, var(--vir-red-on-self-decoration-bg, var(--vira-red-650, #D02C27)))",
+                            "cssText": "var(--vir-red-on-self-decoration-inverse-fg, var(--vir-red-on-self-decoration-bg, var(--vira-red-600, #E2322C)))",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -3713,7 +3713,7 @@ export default {
                             ]
                         },
                         "syntax": "*",
-                        "default": "var(--vir-red-on-self-decoration-bg, var(--vira-red-650, #D02C27))"
+                        "default": "var(--vir-red-on-self-decoration-bg, var(--vira-red-600, #E2322C))"
                     },
                     "background": {
                         "name": {
@@ -3744,7 +3744,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-650, #D02C27)",
+                            "cssText": "var(--vira-red-600, #E2322C)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -3762,7 +3762,7 @@ export default {
                         },
                         "value": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vir-red-on-self-invisible-inverse-fg, var(--vir-red-on-self-invisible-bg, var(--vira-red-1000, #43130D)))",
+                            "cssText": "var(--vir-red-on-self-invisible-inverse-fg, var(--vir-red-on-self-invisible-bg, var(--vira-red-800, #82211A)))",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -3770,7 +3770,7 @@ export default {
                             ]
                         },
                         "syntax": "*",
-                        "default": "var(--vir-red-on-self-invisible-bg, var(--vira-red-1000, #43130D))"
+                        "default": "var(--vir-red-on-self-invisible-bg, var(--vira-red-800, #82211A))"
                     },
                     "background": {
                         "name": {
@@ -3801,7 +3801,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-1000, #43130D)",
+                            "cssText": "var(--vira-red-800, #82211A)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -3888,7 +3888,7 @@ export default {
                     "vir-red-foreground-small-body": {
                         "foreground": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-1000, #43130D)",
+                            "cssText": "var(--vira-red-900, #611710)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -3902,7 +3902,7 @@ export default {
                     "vir-red-foreground-body": {
                         "foreground": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-750, #9E231D)",
+                            "cssText": "var(--vira-red-700, #BB2520)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -3916,7 +3916,7 @@ export default {
                     "vir-red-foreground-non-body": {
                         "foreground": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-650, #D02C27)",
+                            "cssText": "var(--vira-red-600, #E2322C)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -3958,7 +3958,7 @@ export default {
                     "vir-red-foreground-decoration": {
                         "foreground": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-350, #FFC1B8)",
+                            "cssText": "var(--vira-red-300, #FFD1CB)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -3972,7 +3972,7 @@ export default {
                     "vir-red-foreground-invisible": {
                         "foreground": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-250, #FFDCD8)",
+                            "cssText": "var(--vira-red-200, #FFE4E1)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -4017,7 +4017,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-1000, #43130D)",
+                            "cssText": "var(--vira-red-800, #82211A)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -4045,7 +4045,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-600, #E2322C)",
+                            "cssText": "var(--vira-red-500, #FF564A)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -4087,7 +4087,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-350, #FFC1B8)",
+                            "cssText": "var(--vira-red-300, #FFD1CB)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -4143,7 +4143,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-250, #FFDCD8)",
+                            "cssText": "var(--vira-red-200, #FFE4E1)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -4157,7 +4157,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-350, #FFC1B8)",
+                            "cssText": "var(--vira-red-300, #FFD1CB)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -4199,7 +4199,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-650, #D02C27)",
+                            "cssText": "var(--vira-red-600, #E2322C)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -4213,7 +4213,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-750, #9E231D)",
+                            "cssText": "var(--vira-red-700, #BB2520)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -4227,7 +4227,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-1000, #43130D)",
+                            "cssText": "var(--vira-red-900, #611710)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -4301,7 +4301,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-250, #FFDCD8)",
+                            "cssText": "var(--vira-red-200, #FFE4E1)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -4321,7 +4321,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-350, #FFC1B8)",
+                            "cssText": "var(--vira-red-300, #FFD1CB)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -4341,7 +4341,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-450, #FF8274)",
+                            "cssText": "var(--vira-red-400, #FFA79B)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -4381,7 +4381,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-650, #D02C27)",
+                            "cssText": "var(--vira-red-600, #E2322C)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -4401,7 +4401,7 @@ export default {
                         },
                         "background": {
                             "_$cssResult$": true,
-                            "cssText": "var(--vira-red-1000, #43130D)",
+                            "cssText": "var(--vira-red-800, #82211A)",
                             "_strings": [
                                 "var(",
                                 ", ",
@@ -4445,9 +4445,9 @@ export default {
                 "--vir-default-fg": "white",
                 "--vir-red-foreground-highest-contrast-fg": "var(--vira-red-100, #FFF6F5)",
                 "--vir-red-foreground-highest-contrast-bg": "var(--vir-default-bg, white)",
-                "--vir-red-foreground-small-body-fg": "var(--vira-red-250, #FFDCD8)",
+                "--vir-red-foreground-small-body-fg": "var(--vira-red-200, #FFE4E1)",
                 "--vir-red-foreground-small-body-bg": "var(--vir-default-bg, white)",
-                "--vir-red-foreground-body-fg": "var(--vira-red-350, #FFC1B8)",
+                "--vir-red-foreground-body-fg": "var(--vira-red-300, #FFD1CB)",
                 "--vir-red-foreground-body-bg": "var(--vir-default-bg, white)",
                 "--vir-red-foreground-non-body-fg": "var(--vira-red-400, #FFA79B)",
                 "--vir-red-foreground-non-body-bg": "var(--vir-default-bg, white)",
@@ -4455,44 +4455,44 @@ export default {
                 "--vir-red-foreground-header-bg": "var(--vir-default-bg, white)",
                 "--vir-red-foreground-placeholder-fg": "var(--vira-red-600, #E2322C)",
                 "--vir-red-foreground-placeholder-bg": "var(--vir-default-bg, white)",
-                "--vir-red-foreground-decoration-fg": "var(--vira-red-750, #9E231D)",
+                "--vir-red-foreground-decoration-fg": "var(--vira-red-700, #BB2520)",
                 "--vir-red-foreground-decoration-bg": "var(--vir-default-bg, white)",
-                "--vir-red-foreground-invisible-fg": "var(--vira-red-1000, #43130D)",
+                "--vir-red-foreground-invisible-fg": "var(--vira-red-800, #82211A)",
                 "--vir-red-foreground-invisible-bg": "var(--vir-default-bg, white)",
                 "--vir-red-foreground-lowest-contrast-fg": "var(--vira-red-1000, #43130D)",
                 "--vir-red-foreground-lowest-contrast-bg": "var(--vir-default-bg, white)",
                 "--vir-red-behind-bg-highest-contrast-fg": "var(--vir-default-bg, white)",
                 "--vir-red-behind-bg-highest-contrast-bg": "var(--vira-red-100, #FFF6F5)",
                 "--vir-red-behind-bg-small-body-fg": "var(--vir-default-bg, white)",
-                "--vir-red-behind-bg-small-body-bg": "var(--vira-red-250, #FFDCD8)",
+                "--vir-red-behind-bg-small-body-bg": "var(--vira-red-200, #FFE4E1)",
                 "--vir-red-behind-bg-body-fg": "var(--vir-default-bg, white)",
-                "--vir-red-behind-bg-body-bg": "var(--vira-red-350, #FFC1B8)",
+                "--vir-red-behind-bg-body-bg": "var(--vira-red-300, #FFD1CB)",
                 "--vir-red-behind-bg-non-body-fg": "var(--vir-default-bg, white)",
                 "--vir-red-behind-bg-non-body-bg": "var(--vira-red-400, #FFA79B)",
                 "--vir-red-behind-bg-header-fg": "var(--vir-default-bg, white)",
                 "--vir-red-behind-bg-header-bg": "var(--vira-red-500, #FF564A)",
                 "--vir-red-behind-bg-placeholder-fg": "var(--vir-default-bg, white)",
-                "--vir-red-behind-bg-placeholder-bg": "var(--vira-red-650, #D02C27)",
+                "--vir-red-behind-bg-placeholder-bg": "var(--vira-red-600, #E2322C)",
                 "--vir-red-behind-bg-decoration-fg": "var(--vir-default-bg, white)",
-                "--vir-red-behind-bg-decoration-bg": "var(--vira-red-750, #9E231D)",
+                "--vir-red-behind-bg-decoration-bg": "var(--vira-red-700, #BB2520)",
                 "--vir-red-behind-bg-invisible-fg": "var(--vir-default-bg, white)",
-                "--vir-red-behind-bg-invisible-bg": "var(--vira-red-1000, #43130D)",
+                "--vir-red-behind-bg-invisible-bg": "var(--vira-red-900, #611710)",
                 "--vir-red-behind-bg-lowest-contrast-fg": "var(--vir-default-bg, white)",
                 "--vir-red-behind-bg-lowest-contrast-bg": "var(--vira-red-1000, #43130D)",
                 "--vir-red-behind-fg-highest-contrast-fg": "var(--vir-default-fg, black)",
                 "--vir-red-behind-fg-highest-contrast-bg": "var(--vira-red-1000, #43130D)",
                 "--vir-red-behind-fg-small-body-fg": "var(--vir-default-fg, black)",
-                "--vir-red-behind-fg-small-body-bg": "var(--vira-red-1000, #43130D)",
+                "--vir-red-behind-fg-small-body-bg": "var(--vira-red-800, #82211A)",
                 "--vir-red-behind-fg-body-fg": "var(--vir-default-fg, black)",
                 "--vir-red-behind-fg-body-bg": "var(--vira-red-700, #BB2520)",
                 "--vir-red-behind-fg-non-body-fg": "var(--vir-default-fg, black)",
-                "--vir-red-behind-fg-non-body-bg": "var(--vira-red-600, #E2322C)",
+                "--vir-red-behind-fg-non-body-bg": "var(--vira-red-500, #FF564A)",
                 "--vir-red-behind-fg-header-fg": "var(--vir-default-fg, black)",
                 "--vir-red-behind-fg-header-bg": "var(--vira-red-450, #FF8274)",
                 "--vir-red-behind-fg-placeholder-fg": "var(--vir-default-fg, black)",
                 "--vir-red-behind-fg-placeholder-bg": "var(--vira-red-400, #FFA79B)",
                 "--vir-red-behind-fg-decoration-fg": "var(--vir-default-fg, black)",
-                "--vir-red-behind-fg-decoration-bg": "var(--vira-red-350, #FFC1B8)",
+                "--vir-red-behind-fg-decoration-bg": "var(--vira-red-300, #FFD1CB)",
                 "--vir-red-behind-fg-invisible-fg": "var(--vir-default-fg, black)",
                 "--vir-red-behind-fg-invisible-bg": "var(--vira-red-200, #FFE4E1)",
                 "--vir-red-behind-fg-lowest-contrast-fg": "var(--vir-default-fg, black)",
@@ -4502,7 +4502,7 @@ export default {
                 "--vir-red-on-self-small-body-fg": "var(--vira-red-200, #FFE4E1)",
                 "--vir-red-on-self-small-body-bg": "var(--vira-red-1000, #43130D)",
                 "--vir-red-on-self-body-fg": "var(--vira-red-200, #FFE4E1)",
-                "--vir-red-on-self-body-bg": "var(--vira-red-750, #9E231D)",
+                "--vir-red-on-self-body-bg": "var(--vira-red-800, #82211A)",
                 "--vir-red-on-self-non-body-fg": "var(--vira-red-200, #FFE4E1)",
                 "--vir-red-on-self-non-body-bg": "var(--vira-red-600, #E2322C)",
                 "--vir-red-on-self-header-fg": "var(--vira-red-200, #FFE4E1)",
@@ -4619,7 +4619,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-foreground-small-body-fg, var(--vira-red-1000, #43130D))",
+                                "cssText": "var(--vir-red-foreground-small-body-fg, var(--vira-red-900, #611710))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -4627,7 +4627,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vira-red-1000, #43130D)"
+                            "default": "var(--vira-red-900, #611710)"
                         },
                         "background": {
                             "name": {
@@ -4649,7 +4649,7 @@ export default {
                         "init": {
                             "foreground": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-1000, #43130D)",
+                                "cssText": "var(--vira-red-900, #611710)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -4670,7 +4670,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-foreground-body-fg, var(--vira-red-750, #9E231D))",
+                                "cssText": "var(--vir-red-foreground-body-fg, var(--vira-red-700, #BB2520))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -4678,7 +4678,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vira-red-750, #9E231D)"
+                            "default": "var(--vira-red-700, #BB2520)"
                         },
                         "background": {
                             "name": {
@@ -4700,7 +4700,7 @@ export default {
                         "init": {
                             "foreground": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-750, #9E231D)",
+                                "cssText": "var(--vira-red-700, #BB2520)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -4721,7 +4721,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-foreground-non-body-fg, var(--vira-red-650, #D02C27))",
+                                "cssText": "var(--vir-red-foreground-non-body-fg, var(--vira-red-600, #E2322C))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -4729,7 +4729,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vira-red-650, #D02C27)"
+                            "default": "var(--vira-red-600, #E2322C)"
                         },
                         "background": {
                             "name": {
@@ -4751,7 +4751,7 @@ export default {
                         "init": {
                             "foreground": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-650, #D02C27)",
+                                "cssText": "var(--vira-red-600, #E2322C)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -4874,7 +4874,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-foreground-decoration-fg, var(--vira-red-350, #FFC1B8))",
+                                "cssText": "var(--vir-red-foreground-decoration-fg, var(--vira-red-300, #FFD1CB))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -4882,7 +4882,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vira-red-350, #FFC1B8)"
+                            "default": "var(--vira-red-300, #FFD1CB)"
                         },
                         "background": {
                             "name": {
@@ -4904,7 +4904,7 @@ export default {
                         "init": {
                             "foreground": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-350, #FFC1B8)",
+                                "cssText": "var(--vira-red-300, #FFD1CB)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -4925,7 +4925,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-foreground-invisible-fg, var(--vira-red-250, #FFDCD8))",
+                                "cssText": "var(--vir-red-foreground-invisible-fg, var(--vira-red-200, #FFE4E1))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -4933,7 +4933,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vira-red-250, #FFDCD8)"
+                            "default": "var(--vira-red-200, #FFE4E1)"
                         },
                         "background": {
                             "name": {
@@ -4955,7 +4955,7 @@ export default {
                         "init": {
                             "foreground": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-250, #FFDCD8)",
+                                "cssText": "var(--vira-red-200, #FFE4E1)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -5095,7 +5095,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-behind-bg-small-body-bg, var(--vira-red-1000, #43130D))",
+                                "cssText": "var(--vir-red-behind-bg-small-body-bg, var(--vira-red-800, #82211A))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -5103,7 +5103,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vira-red-1000, #43130D)"
+                            "default": "var(--vira-red-800, #82211A)"
                         },
                         "init": {
                             "foreground": {
@@ -5111,7 +5111,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-1000, #43130D)",
+                                "cssText": "var(--vira-red-800, #82211A)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -5197,7 +5197,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-behind-bg-non-body-bg, var(--vira-red-600, #E2322C))",
+                                "cssText": "var(--vir-red-behind-bg-non-body-bg, var(--vira-red-500, #FF564A))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -5205,7 +5205,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vira-red-600, #E2322C)"
+                            "default": "var(--vira-red-500, #FF564A)"
                         },
                         "init": {
                             "foreground": {
@@ -5213,7 +5213,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-600, #E2322C)",
+                                "cssText": "var(--vira-red-500, #FF564A)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -5350,7 +5350,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-behind-bg-decoration-bg, var(--vira-red-350, #FFC1B8))",
+                                "cssText": "var(--vir-red-behind-bg-decoration-bg, var(--vira-red-300, #FFD1CB))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -5358,7 +5358,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vira-red-350, #FFC1B8)"
+                            "default": "var(--vira-red-300, #FFD1CB)"
                         },
                         "init": {
                             "foreground": {
@@ -5366,7 +5366,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-350, #FFC1B8)",
+                                "cssText": "var(--vira-red-300, #FFD1CB)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -5554,7 +5554,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-behind-fg-small-body-bg, var(--vira-red-250, #FFDCD8))",
+                                "cssText": "var(--vir-red-behind-fg-small-body-bg, var(--vira-red-200, #FFE4E1))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -5562,7 +5562,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vira-red-250, #FFDCD8)"
+                            "default": "var(--vira-red-200, #FFE4E1)"
                         },
                         "init": {
                             "foreground": {
@@ -5570,7 +5570,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-250, #FFDCD8)",
+                                "cssText": "var(--vira-red-200, #FFE4E1)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -5605,7 +5605,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-behind-fg-body-bg, var(--vira-red-350, #FFC1B8))",
+                                "cssText": "var(--vir-red-behind-fg-body-bg, var(--vira-red-300, #FFD1CB))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -5613,7 +5613,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vira-red-350, #FFC1B8)"
+                            "default": "var(--vira-red-300, #FFD1CB)"
                         },
                         "init": {
                             "foreground": {
@@ -5621,7 +5621,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-350, #FFC1B8)",
+                                "cssText": "var(--vira-red-300, #FFD1CB)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -5758,7 +5758,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-behind-fg-placeholder-bg, var(--vira-red-650, #D02C27))",
+                                "cssText": "var(--vir-red-behind-fg-placeholder-bg, var(--vira-red-600, #E2322C))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -5766,7 +5766,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vira-red-650, #D02C27)"
+                            "default": "var(--vira-red-600, #E2322C)"
                         },
                         "init": {
                             "foreground": {
@@ -5774,7 +5774,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-650, #D02C27)",
+                                "cssText": "var(--vira-red-600, #E2322C)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -5809,7 +5809,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-behind-fg-decoration-bg, var(--vira-red-750, #9E231D))",
+                                "cssText": "var(--vir-red-behind-fg-decoration-bg, var(--vira-red-700, #BB2520))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -5817,7 +5817,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vira-red-750, #9E231D)"
+                            "default": "var(--vira-red-700, #BB2520)"
                         },
                         "init": {
                             "foreground": {
@@ -5825,7 +5825,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-750, #9E231D)",
+                                "cssText": "var(--vira-red-700, #BB2520)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -5860,7 +5860,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-behind-fg-invisible-bg, var(--vira-red-1000, #43130D))",
+                                "cssText": "var(--vir-red-behind-fg-invisible-bg, var(--vira-red-900, #611710))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -5868,7 +5868,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vira-red-1000, #43130D)"
+                            "default": "var(--vira-red-900, #611710)"
                         },
                         "init": {
                             "foreground": {
@@ -5876,7 +5876,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-1000, #43130D)",
+                                "cssText": "var(--vira-red-900, #611710)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -6076,7 +6076,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-on-self-body-bg, var(--vira-red-250, #FFDCD8))",
+                                "cssText": "var(--vir-red-on-self-body-bg, var(--vira-red-200, #FFE4E1))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -6084,7 +6084,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vira-red-250, #FFDCD8)"
+                            "default": "var(--vira-red-200, #FFE4E1)"
                         },
                         "init": {
                             "foreground": {
@@ -6098,7 +6098,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-250, #FFDCD8)",
+                                "cssText": "var(--vira-red-200, #FFE4E1)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -6133,7 +6133,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-on-self-non-body-bg, var(--vira-red-350, #FFC1B8))",
+                                "cssText": "var(--vir-red-on-self-non-body-bg, var(--vira-red-300, #FFD1CB))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -6141,7 +6141,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vira-red-350, #FFC1B8)"
+                            "default": "var(--vira-red-300, #FFD1CB)"
                         },
                         "init": {
                             "foreground": {
@@ -6155,7 +6155,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-350, #FFC1B8)",
+                                "cssText": "var(--vira-red-300, #FFD1CB)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -6190,7 +6190,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-on-self-header-bg, var(--vira-red-450, #FF8274))",
+                                "cssText": "var(--vir-red-on-self-header-bg, var(--vira-red-400, #FFA79B))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -6198,7 +6198,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vira-red-450, #FF8274)"
+                            "default": "var(--vira-red-400, #FFA79B)"
                         },
                         "init": {
                             "foreground": {
@@ -6212,7 +6212,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-450, #FF8274)",
+                                "cssText": "var(--vira-red-400, #FFA79B)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -6304,7 +6304,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-on-self-decoration-bg, var(--vira-red-650, #D02C27))",
+                                "cssText": "var(--vir-red-on-self-decoration-bg, var(--vira-red-600, #E2322C))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -6312,7 +6312,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vira-red-650, #D02C27)"
+                            "default": "var(--vira-red-600, #E2322C)"
                         },
                         "init": {
                             "foreground": {
@@ -6326,7 +6326,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-650, #D02C27)",
+                                "cssText": "var(--vira-red-600, #E2322C)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -6361,7 +6361,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-on-self-invisible-bg, var(--vira-red-1000, #43130D))",
+                                "cssText": "var(--vir-red-on-self-invisible-bg, var(--vira-red-800, #82211A))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -6369,7 +6369,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vira-red-1000, #43130D)"
+                            "default": "var(--vira-red-800, #82211A)"
                         },
                         "init": {
                             "foreground": {
@@ -6383,7 +6383,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-1000, #43130D)",
+                                "cssText": "var(--vira-red-800, #82211A)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -6570,7 +6570,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-foreground-small-body-inverse-bg, var(--vir-red-foreground-small-body-fg, var(--vira-red-1000, #43130D)))",
+                                "cssText": "var(--vir-red-foreground-small-body-inverse-bg, var(--vir-red-foreground-small-body-fg, var(--vira-red-900, #611710)))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -6578,12 +6578,12 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vir-red-foreground-small-body-fg, var(--vira-red-1000, #43130D))"
+                            "default": "var(--vir-red-foreground-small-body-fg, var(--vira-red-900, #611710))"
                         },
                         "init": {
                             "foreground": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-1000, #43130D)",
+                                "cssText": "var(--vira-red-900, #611710)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -6621,7 +6621,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-foreground-body-inverse-bg, var(--vir-red-foreground-body-fg, var(--vira-red-750, #9E231D)))",
+                                "cssText": "var(--vir-red-foreground-body-inverse-bg, var(--vir-red-foreground-body-fg, var(--vira-red-700, #BB2520)))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -6629,12 +6629,12 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vir-red-foreground-body-fg, var(--vira-red-750, #9E231D))"
+                            "default": "var(--vir-red-foreground-body-fg, var(--vira-red-700, #BB2520))"
                         },
                         "init": {
                             "foreground": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-750, #9E231D)",
+                                "cssText": "var(--vira-red-700, #BB2520)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -6672,7 +6672,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-foreground-non-body-inverse-bg, var(--vir-red-foreground-non-body-fg, var(--vira-red-650, #D02C27)))",
+                                "cssText": "var(--vir-red-foreground-non-body-inverse-bg, var(--vir-red-foreground-non-body-fg, var(--vira-red-600, #E2322C)))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -6680,12 +6680,12 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vir-red-foreground-non-body-fg, var(--vira-red-650, #D02C27))"
+                            "default": "var(--vir-red-foreground-non-body-fg, var(--vira-red-600, #E2322C))"
                         },
                         "init": {
                             "foreground": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-650, #D02C27)",
+                                "cssText": "var(--vira-red-600, #E2322C)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -6825,7 +6825,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-foreground-decoration-inverse-bg, var(--vir-red-foreground-decoration-fg, var(--vira-red-350, #FFC1B8)))",
+                                "cssText": "var(--vir-red-foreground-decoration-inverse-bg, var(--vir-red-foreground-decoration-fg, var(--vira-red-300, #FFD1CB)))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -6833,12 +6833,12 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vir-red-foreground-decoration-fg, var(--vira-red-350, #FFC1B8))"
+                            "default": "var(--vir-red-foreground-decoration-fg, var(--vira-red-300, #FFD1CB))"
                         },
                         "init": {
                             "foreground": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-350, #FFC1B8)",
+                                "cssText": "var(--vira-red-300, #FFD1CB)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -6876,7 +6876,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-foreground-invisible-inverse-bg, var(--vir-red-foreground-invisible-fg, var(--vira-red-250, #FFDCD8)))",
+                                "cssText": "var(--vir-red-foreground-invisible-inverse-bg, var(--vir-red-foreground-invisible-fg, var(--vira-red-200, #FFE4E1)))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -6884,12 +6884,12 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vir-red-foreground-invisible-fg, var(--vira-red-250, #FFDCD8))"
+                            "default": "var(--vir-red-foreground-invisible-fg, var(--vira-red-200, #FFE4E1))"
                         },
                         "init": {
                             "foreground": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-250, #FFDCD8)",
+                                "cssText": "var(--vira-red-200, #FFE4E1)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -7012,7 +7012,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-behind-bg-small-body-inverse-fg, var(--vir-red-behind-bg-small-body-bg, var(--vira-red-1000, #43130D)))",
+                                "cssText": "var(--vir-red-behind-bg-small-body-inverse-fg, var(--vir-red-behind-bg-small-body-bg, var(--vira-red-800, #82211A)))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -7020,7 +7020,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vir-red-behind-bg-small-body-bg, var(--vira-red-1000, #43130D))"
+                            "default": "var(--vir-red-behind-bg-small-body-bg, var(--vira-red-800, #82211A))"
                         },
                         "background": {
                             "name": {
@@ -7045,7 +7045,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-1000, #43130D)",
+                                "cssText": "var(--vira-red-800, #82211A)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -7114,7 +7114,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-behind-bg-non-body-inverse-fg, var(--vir-red-behind-bg-non-body-bg, var(--vira-red-600, #E2322C)))",
+                                "cssText": "var(--vir-red-behind-bg-non-body-inverse-fg, var(--vir-red-behind-bg-non-body-bg, var(--vira-red-500, #FF564A)))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -7122,7 +7122,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vir-red-behind-bg-non-body-bg, var(--vira-red-600, #E2322C))"
+                            "default": "var(--vir-red-behind-bg-non-body-bg, var(--vira-red-500, #FF564A))"
                         },
                         "background": {
                             "name": {
@@ -7147,7 +7147,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-600, #E2322C)",
+                                "cssText": "var(--vira-red-500, #FF564A)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -7267,7 +7267,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-behind-bg-decoration-inverse-fg, var(--vir-red-behind-bg-decoration-bg, var(--vira-red-350, #FFC1B8)))",
+                                "cssText": "var(--vir-red-behind-bg-decoration-inverse-fg, var(--vir-red-behind-bg-decoration-bg, var(--vira-red-300, #FFD1CB)))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -7275,7 +7275,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vir-red-behind-bg-decoration-bg, var(--vira-red-350, #FFC1B8))"
+                            "default": "var(--vir-red-behind-bg-decoration-bg, var(--vira-red-300, #FFD1CB))"
                         },
                         "background": {
                             "name": {
@@ -7300,7 +7300,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-350, #FFC1B8)",
+                                "cssText": "var(--vira-red-300, #FFD1CB)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -7471,7 +7471,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-behind-fg-small-body-inverse-fg, var(--vir-red-behind-fg-small-body-bg, var(--vira-red-250, #FFDCD8)))",
+                                "cssText": "var(--vir-red-behind-fg-small-body-inverse-fg, var(--vir-red-behind-fg-small-body-bg, var(--vira-red-200, #FFE4E1)))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -7479,7 +7479,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vir-red-behind-fg-small-body-bg, var(--vira-red-250, #FFDCD8))"
+                            "default": "var(--vir-red-behind-fg-small-body-bg, var(--vira-red-200, #FFE4E1))"
                         },
                         "background": {
                             "name": {
@@ -7504,7 +7504,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-250, #FFDCD8)",
+                                "cssText": "var(--vira-red-200, #FFE4E1)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -7522,7 +7522,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-behind-fg-body-inverse-fg, var(--vir-red-behind-fg-body-bg, var(--vira-red-350, #FFC1B8)))",
+                                "cssText": "var(--vir-red-behind-fg-body-inverse-fg, var(--vir-red-behind-fg-body-bg, var(--vira-red-300, #FFD1CB)))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -7530,7 +7530,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vir-red-behind-fg-body-bg, var(--vira-red-350, #FFC1B8))"
+                            "default": "var(--vir-red-behind-fg-body-bg, var(--vira-red-300, #FFD1CB))"
                         },
                         "background": {
                             "name": {
@@ -7555,7 +7555,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-350, #FFC1B8)",
+                                "cssText": "var(--vira-red-300, #FFD1CB)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -7675,7 +7675,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-behind-fg-placeholder-inverse-fg, var(--vir-red-behind-fg-placeholder-bg, var(--vira-red-650, #D02C27)))",
+                                "cssText": "var(--vir-red-behind-fg-placeholder-inverse-fg, var(--vir-red-behind-fg-placeholder-bg, var(--vira-red-600, #E2322C)))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -7683,7 +7683,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vir-red-behind-fg-placeholder-bg, var(--vira-red-650, #D02C27))"
+                            "default": "var(--vir-red-behind-fg-placeholder-bg, var(--vira-red-600, #E2322C))"
                         },
                         "background": {
                             "name": {
@@ -7708,7 +7708,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-650, #D02C27)",
+                                "cssText": "var(--vira-red-600, #E2322C)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -7726,7 +7726,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-behind-fg-decoration-inverse-fg, var(--vir-red-behind-fg-decoration-bg, var(--vira-red-750, #9E231D)))",
+                                "cssText": "var(--vir-red-behind-fg-decoration-inverse-fg, var(--vir-red-behind-fg-decoration-bg, var(--vira-red-700, #BB2520)))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -7734,7 +7734,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vir-red-behind-fg-decoration-bg, var(--vira-red-750, #9E231D))"
+                            "default": "var(--vir-red-behind-fg-decoration-bg, var(--vira-red-700, #BB2520))"
                         },
                         "background": {
                             "name": {
@@ -7759,7 +7759,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-750, #9E231D)",
+                                "cssText": "var(--vira-red-700, #BB2520)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -7777,7 +7777,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-behind-fg-invisible-inverse-fg, var(--vir-red-behind-fg-invisible-bg, var(--vira-red-1000, #43130D)))",
+                                "cssText": "var(--vir-red-behind-fg-invisible-inverse-fg, var(--vir-red-behind-fg-invisible-bg, var(--vira-red-900, #611710)))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -7785,7 +7785,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vir-red-behind-fg-invisible-bg, var(--vira-red-1000, #43130D))"
+                            "default": "var(--vir-red-behind-fg-invisible-bg, var(--vira-red-900, #611710))"
                         },
                         "background": {
                             "name": {
@@ -7810,7 +7810,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-1000, #43130D)",
+                                "cssText": "var(--vira-red-900, #611710)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -7993,7 +7993,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-on-self-body-inverse-fg, var(--vir-red-on-self-body-bg, var(--vira-red-250, #FFDCD8)))",
+                                "cssText": "var(--vir-red-on-self-body-inverse-fg, var(--vir-red-on-self-body-bg, var(--vira-red-200, #FFE4E1)))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -8001,7 +8001,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vir-red-on-self-body-bg, var(--vira-red-250, #FFDCD8))"
+                            "default": "var(--vir-red-on-self-body-bg, var(--vira-red-200, #FFE4E1))"
                         },
                         "background": {
                             "name": {
@@ -8032,7 +8032,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-250, #FFDCD8)",
+                                "cssText": "var(--vira-red-200, #FFE4E1)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -8050,7 +8050,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-on-self-non-body-inverse-fg, var(--vir-red-on-self-non-body-bg, var(--vira-red-350, #FFC1B8)))",
+                                "cssText": "var(--vir-red-on-self-non-body-inverse-fg, var(--vir-red-on-self-non-body-bg, var(--vira-red-300, #FFD1CB)))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -8058,7 +8058,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vir-red-on-self-non-body-bg, var(--vira-red-350, #FFC1B8))"
+                            "default": "var(--vir-red-on-self-non-body-bg, var(--vira-red-300, #FFD1CB))"
                         },
                         "background": {
                             "name": {
@@ -8089,7 +8089,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-350, #FFC1B8)",
+                                "cssText": "var(--vira-red-300, #FFD1CB)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -8107,7 +8107,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-on-self-header-inverse-fg, var(--vir-red-on-self-header-bg, var(--vira-red-450, #FF8274)))",
+                                "cssText": "var(--vir-red-on-self-header-inverse-fg, var(--vir-red-on-self-header-bg, var(--vira-red-400, #FFA79B)))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -8115,7 +8115,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vir-red-on-self-header-bg, var(--vira-red-450, #FF8274))"
+                            "default": "var(--vir-red-on-self-header-bg, var(--vira-red-400, #FFA79B))"
                         },
                         "background": {
                             "name": {
@@ -8146,7 +8146,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-450, #FF8274)",
+                                "cssText": "var(--vira-red-400, #FFA79B)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -8221,7 +8221,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-on-self-decoration-inverse-fg, var(--vir-red-on-self-decoration-bg, var(--vira-red-650, #D02C27)))",
+                                "cssText": "var(--vir-red-on-self-decoration-inverse-fg, var(--vir-red-on-self-decoration-bg, var(--vira-red-600, #E2322C)))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -8229,7 +8229,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vir-red-on-self-decoration-bg, var(--vira-red-650, #D02C27))"
+                            "default": "var(--vir-red-on-self-decoration-bg, var(--vira-red-600, #E2322C))"
                         },
                         "background": {
                             "name": {
@@ -8260,7 +8260,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-650, #D02C27)",
+                                "cssText": "var(--vira-red-600, #E2322C)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -8278,7 +8278,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-on-self-invisible-inverse-fg, var(--vir-red-on-self-invisible-bg, var(--vira-red-1000, #43130D)))",
+                                "cssText": "var(--vir-red-on-self-invisible-inverse-fg, var(--vir-red-on-self-invisible-bg, var(--vira-red-800, #82211A)))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -8286,7 +8286,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vir-red-on-self-invisible-bg, var(--vira-red-1000, #43130D))"
+                            "default": "var(--vir-red-on-self-invisible-bg, var(--vira-red-800, #82211A))"
                         },
                         "background": {
                             "name": {
@@ -8317,7 +8317,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-1000, #43130D)",
+                                "cssText": "var(--vira-red-800, #82211A)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -8404,7 +8404,7 @@ export default {
                         "vir-red-foreground-small-body": {
                             "foreground": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-1000, #43130D)",
+                                "cssText": "var(--vira-red-900, #611710)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -8418,7 +8418,7 @@ export default {
                         "vir-red-foreground-body": {
                             "foreground": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-750, #9E231D)",
+                                "cssText": "var(--vira-red-700, #BB2520)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -8432,7 +8432,7 @@ export default {
                         "vir-red-foreground-non-body": {
                             "foreground": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-650, #D02C27)",
+                                "cssText": "var(--vira-red-600, #E2322C)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -8474,7 +8474,7 @@ export default {
                         "vir-red-foreground-decoration": {
                             "foreground": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-350, #FFC1B8)",
+                                "cssText": "var(--vira-red-300, #FFD1CB)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -8488,7 +8488,7 @@ export default {
                         "vir-red-foreground-invisible": {
                             "foreground": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-250, #FFDCD8)",
+                                "cssText": "var(--vira-red-200, #FFE4E1)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -8533,7 +8533,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-1000, #43130D)",
+                                "cssText": "var(--vira-red-800, #82211A)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -8561,7 +8561,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-600, #E2322C)",
+                                "cssText": "var(--vira-red-500, #FF564A)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -8603,7 +8603,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-350, #FFC1B8)",
+                                "cssText": "var(--vira-red-300, #FFD1CB)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -8659,7 +8659,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-250, #FFDCD8)",
+                                "cssText": "var(--vira-red-200, #FFE4E1)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -8673,7 +8673,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-350, #FFC1B8)",
+                                "cssText": "var(--vira-red-300, #FFD1CB)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -8715,7 +8715,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-650, #D02C27)",
+                                "cssText": "var(--vira-red-600, #E2322C)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -8729,7 +8729,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-750, #9E231D)",
+                                "cssText": "var(--vira-red-700, #BB2520)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -8743,7 +8743,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-1000, #43130D)",
+                                "cssText": "var(--vira-red-900, #611710)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -8817,7 +8817,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-250, #FFDCD8)",
+                                "cssText": "var(--vira-red-200, #FFE4E1)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -8837,7 +8837,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-350, #FFC1B8)",
+                                "cssText": "var(--vira-red-300, #FFD1CB)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -8857,7 +8857,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-450, #FF8274)",
+                                "cssText": "var(--vira-red-400, #FFA79B)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -8897,7 +8897,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-650, #D02C27)",
+                                "cssText": "var(--vira-red-600, #E2322C)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -8917,7 +8917,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-1000, #43130D)",
+                                "cssText": "var(--vira-red-800, #82211A)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -9057,7 +9057,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-foreground-small-body-fg, var(--vira-red-250, #FFDCD8))",
+                                "cssText": "var(--vir-red-foreground-small-body-fg, var(--vira-red-200, #FFE4E1))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -9065,7 +9065,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vira-red-250, #FFDCD8)"
+                            "default": "var(--vira-red-200, #FFE4E1)"
                         },
                         "background": {
                             "name": {
@@ -9087,7 +9087,7 @@ export default {
                         "init": {
                             "foreground": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-250, #FFDCD8)",
+                                "cssText": "var(--vira-red-200, #FFE4E1)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -9108,7 +9108,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-foreground-body-fg, var(--vira-red-350, #FFC1B8))",
+                                "cssText": "var(--vir-red-foreground-body-fg, var(--vira-red-300, #FFD1CB))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -9116,7 +9116,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vira-red-350, #FFC1B8)"
+                            "default": "var(--vira-red-300, #FFD1CB)"
                         },
                         "background": {
                             "name": {
@@ -9138,7 +9138,7 @@ export default {
                         "init": {
                             "foreground": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-350, #FFC1B8)",
+                                "cssText": "var(--vira-red-300, #FFD1CB)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -9312,7 +9312,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-foreground-decoration-fg, var(--vira-red-750, #9E231D))",
+                                "cssText": "var(--vir-red-foreground-decoration-fg, var(--vira-red-700, #BB2520))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -9320,7 +9320,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vira-red-750, #9E231D)"
+                            "default": "var(--vira-red-700, #BB2520)"
                         },
                         "background": {
                             "name": {
@@ -9342,7 +9342,7 @@ export default {
                         "init": {
                             "foreground": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-750, #9E231D)",
+                                "cssText": "var(--vira-red-700, #BB2520)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -9363,7 +9363,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-foreground-invisible-fg, var(--vira-red-1000, #43130D))",
+                                "cssText": "var(--vir-red-foreground-invisible-fg, var(--vira-red-800, #82211A))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -9371,7 +9371,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vira-red-1000, #43130D)"
+                            "default": "var(--vira-red-800, #82211A)"
                         },
                         "background": {
                             "name": {
@@ -9393,7 +9393,7 @@ export default {
                         "init": {
                             "foreground": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-1000, #43130D)",
+                                "cssText": "var(--vira-red-800, #82211A)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -9533,7 +9533,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-behind-bg-small-body-bg, var(--vira-red-250, #FFDCD8))",
+                                "cssText": "var(--vir-red-behind-bg-small-body-bg, var(--vira-red-200, #FFE4E1))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -9541,7 +9541,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vira-red-250, #FFDCD8)"
+                            "default": "var(--vira-red-200, #FFE4E1)"
                         },
                         "init": {
                             "foreground": {
@@ -9549,7 +9549,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-250, #FFDCD8)",
+                                "cssText": "var(--vira-red-200, #FFE4E1)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -9584,7 +9584,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-behind-bg-body-bg, var(--vira-red-350, #FFC1B8))",
+                                "cssText": "var(--vir-red-behind-bg-body-bg, var(--vira-red-300, #FFD1CB))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -9592,7 +9592,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vira-red-350, #FFC1B8)"
+                            "default": "var(--vira-red-300, #FFD1CB)"
                         },
                         "init": {
                             "foreground": {
@@ -9600,7 +9600,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-350, #FFC1B8)",
+                                "cssText": "var(--vira-red-300, #FFD1CB)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -9737,7 +9737,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-behind-bg-placeholder-bg, var(--vira-red-650, #D02C27))",
+                                "cssText": "var(--vir-red-behind-bg-placeholder-bg, var(--vira-red-600, #E2322C))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -9745,7 +9745,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vira-red-650, #D02C27)"
+                            "default": "var(--vira-red-600, #E2322C)"
                         },
                         "init": {
                             "foreground": {
@@ -9753,7 +9753,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-650, #D02C27)",
+                                "cssText": "var(--vira-red-600, #E2322C)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -9788,7 +9788,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-behind-bg-decoration-bg, var(--vira-red-750, #9E231D))",
+                                "cssText": "var(--vir-red-behind-bg-decoration-bg, var(--vira-red-700, #BB2520))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -9796,7 +9796,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vira-red-750, #9E231D)"
+                            "default": "var(--vira-red-700, #BB2520)"
                         },
                         "init": {
                             "foreground": {
@@ -9804,7 +9804,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-750, #9E231D)",
+                                "cssText": "var(--vira-red-700, #BB2520)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -9839,7 +9839,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-behind-bg-invisible-bg, var(--vira-red-1000, #43130D))",
+                                "cssText": "var(--vir-red-behind-bg-invisible-bg, var(--vira-red-900, #611710))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -9847,7 +9847,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vira-red-1000, #43130D)"
+                            "default": "var(--vira-red-900, #611710)"
                         },
                         "init": {
                             "foreground": {
@@ -9855,7 +9855,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-1000, #43130D)",
+                                "cssText": "var(--vira-red-900, #611710)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -9992,7 +9992,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-behind-fg-small-body-bg, var(--vira-red-1000, #43130D))",
+                                "cssText": "var(--vir-red-behind-fg-small-body-bg, var(--vira-red-800, #82211A))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -10000,7 +10000,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vira-red-1000, #43130D)"
+                            "default": "var(--vira-red-800, #82211A)"
                         },
                         "init": {
                             "foreground": {
@@ -10008,7 +10008,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-1000, #43130D)",
+                                "cssText": "var(--vira-red-800, #82211A)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -10094,7 +10094,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-behind-fg-non-body-bg, var(--vira-red-600, #E2322C))",
+                                "cssText": "var(--vir-red-behind-fg-non-body-bg, var(--vira-red-500, #FF564A))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -10102,7 +10102,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vira-red-600, #E2322C)"
+                            "default": "var(--vira-red-500, #FF564A)"
                         },
                         "init": {
                             "foreground": {
@@ -10110,7 +10110,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-600, #E2322C)",
+                                "cssText": "var(--vira-red-500, #FF564A)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -10247,7 +10247,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-behind-fg-decoration-bg, var(--vira-red-350, #FFC1B8))",
+                                "cssText": "var(--vir-red-behind-fg-decoration-bg, var(--vira-red-300, #FFD1CB))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -10255,7 +10255,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vira-red-350, #FFC1B8)"
+                            "default": "var(--vira-red-300, #FFD1CB)"
                         },
                         "init": {
                             "foreground": {
@@ -10263,7 +10263,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-350, #FFC1B8)",
+                                "cssText": "var(--vira-red-300, #FFD1CB)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -10514,7 +10514,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-on-self-body-bg, var(--vira-red-750, #9E231D))",
+                                "cssText": "var(--vir-red-on-self-body-bg, var(--vira-red-800, #82211A))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -10522,7 +10522,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vira-red-750, #9E231D)"
+                            "default": "var(--vira-red-800, #82211A)"
                         },
                         "init": {
                             "foreground": {
@@ -10536,7 +10536,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-750, #9E231D)",
+                                "cssText": "var(--vira-red-800, #82211A)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -11008,7 +11008,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-foreground-small-body-inverse-bg, var(--vir-red-foreground-small-body-fg, var(--vira-red-250, #FFDCD8)))",
+                                "cssText": "var(--vir-red-foreground-small-body-inverse-bg, var(--vir-red-foreground-small-body-fg, var(--vira-red-200, #FFE4E1)))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -11016,12 +11016,12 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vir-red-foreground-small-body-fg, var(--vira-red-250, #FFDCD8))"
+                            "default": "var(--vir-red-foreground-small-body-fg, var(--vira-red-200, #FFE4E1))"
                         },
                         "init": {
                             "foreground": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-250, #FFDCD8)",
+                                "cssText": "var(--vira-red-200, #FFE4E1)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -11059,7 +11059,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-foreground-body-inverse-bg, var(--vir-red-foreground-body-fg, var(--vira-red-350, #FFC1B8)))",
+                                "cssText": "var(--vir-red-foreground-body-inverse-bg, var(--vir-red-foreground-body-fg, var(--vira-red-300, #FFD1CB)))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -11067,12 +11067,12 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vir-red-foreground-body-fg, var(--vira-red-350, #FFC1B8))"
+                            "default": "var(--vir-red-foreground-body-fg, var(--vira-red-300, #FFD1CB))"
                         },
                         "init": {
                             "foreground": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-350, #FFC1B8)",
+                                "cssText": "var(--vira-red-300, #FFD1CB)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -11263,7 +11263,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-foreground-decoration-inverse-bg, var(--vir-red-foreground-decoration-fg, var(--vira-red-750, #9E231D)))",
+                                "cssText": "var(--vir-red-foreground-decoration-inverse-bg, var(--vir-red-foreground-decoration-fg, var(--vira-red-700, #BB2520)))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -11271,12 +11271,12 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vir-red-foreground-decoration-fg, var(--vira-red-750, #9E231D))"
+                            "default": "var(--vir-red-foreground-decoration-fg, var(--vira-red-700, #BB2520))"
                         },
                         "init": {
                             "foreground": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-750, #9E231D)",
+                                "cssText": "var(--vira-red-700, #BB2520)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -11314,7 +11314,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-foreground-invisible-inverse-bg, var(--vir-red-foreground-invisible-fg, var(--vira-red-1000, #43130D)))",
+                                "cssText": "var(--vir-red-foreground-invisible-inverse-bg, var(--vir-red-foreground-invisible-fg, var(--vira-red-800, #82211A)))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -11322,12 +11322,12 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vir-red-foreground-invisible-fg, var(--vira-red-1000, #43130D))"
+                            "default": "var(--vir-red-foreground-invisible-fg, var(--vira-red-800, #82211A))"
                         },
                         "init": {
                             "foreground": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-1000, #43130D)",
+                                "cssText": "var(--vira-red-800, #82211A)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -11450,7 +11450,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-behind-bg-small-body-inverse-fg, var(--vir-red-behind-bg-small-body-bg, var(--vira-red-250, #FFDCD8)))",
+                                "cssText": "var(--vir-red-behind-bg-small-body-inverse-fg, var(--vir-red-behind-bg-small-body-bg, var(--vira-red-200, #FFE4E1)))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -11458,7 +11458,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vir-red-behind-bg-small-body-bg, var(--vira-red-250, #FFDCD8))"
+                            "default": "var(--vir-red-behind-bg-small-body-bg, var(--vira-red-200, #FFE4E1))"
                         },
                         "background": {
                             "name": {
@@ -11483,7 +11483,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-250, #FFDCD8)",
+                                "cssText": "var(--vira-red-200, #FFE4E1)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -11501,7 +11501,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-behind-bg-body-inverse-fg, var(--vir-red-behind-bg-body-bg, var(--vira-red-350, #FFC1B8)))",
+                                "cssText": "var(--vir-red-behind-bg-body-inverse-fg, var(--vir-red-behind-bg-body-bg, var(--vira-red-300, #FFD1CB)))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -11509,7 +11509,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vir-red-behind-bg-body-bg, var(--vira-red-350, #FFC1B8))"
+                            "default": "var(--vir-red-behind-bg-body-bg, var(--vira-red-300, #FFD1CB))"
                         },
                         "background": {
                             "name": {
@@ -11534,7 +11534,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-350, #FFC1B8)",
+                                "cssText": "var(--vira-red-300, #FFD1CB)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -11654,7 +11654,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-behind-bg-placeholder-inverse-fg, var(--vir-red-behind-bg-placeholder-bg, var(--vira-red-650, #D02C27)))",
+                                "cssText": "var(--vir-red-behind-bg-placeholder-inverse-fg, var(--vir-red-behind-bg-placeholder-bg, var(--vira-red-600, #E2322C)))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -11662,7 +11662,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vir-red-behind-bg-placeholder-bg, var(--vira-red-650, #D02C27))"
+                            "default": "var(--vir-red-behind-bg-placeholder-bg, var(--vira-red-600, #E2322C))"
                         },
                         "background": {
                             "name": {
@@ -11687,7 +11687,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-650, #D02C27)",
+                                "cssText": "var(--vira-red-600, #E2322C)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -11705,7 +11705,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-behind-bg-decoration-inverse-fg, var(--vir-red-behind-bg-decoration-bg, var(--vira-red-750, #9E231D)))",
+                                "cssText": "var(--vir-red-behind-bg-decoration-inverse-fg, var(--vir-red-behind-bg-decoration-bg, var(--vira-red-700, #BB2520)))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -11713,7 +11713,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vir-red-behind-bg-decoration-bg, var(--vira-red-750, #9E231D))"
+                            "default": "var(--vir-red-behind-bg-decoration-bg, var(--vira-red-700, #BB2520))"
                         },
                         "background": {
                             "name": {
@@ -11738,7 +11738,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-750, #9E231D)",
+                                "cssText": "var(--vira-red-700, #BB2520)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -11756,7 +11756,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-behind-bg-invisible-inverse-fg, var(--vir-red-behind-bg-invisible-bg, var(--vira-red-1000, #43130D)))",
+                                "cssText": "var(--vir-red-behind-bg-invisible-inverse-fg, var(--vir-red-behind-bg-invisible-bg, var(--vira-red-900, #611710)))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -11764,7 +11764,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vir-red-behind-bg-invisible-bg, var(--vira-red-1000, #43130D))"
+                            "default": "var(--vir-red-behind-bg-invisible-bg, var(--vira-red-900, #611710))"
                         },
                         "background": {
                             "name": {
@@ -11789,7 +11789,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-1000, #43130D)",
+                                "cssText": "var(--vira-red-900, #611710)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -11909,7 +11909,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-behind-fg-small-body-inverse-fg, var(--vir-red-behind-fg-small-body-bg, var(--vira-red-1000, #43130D)))",
+                                "cssText": "var(--vir-red-behind-fg-small-body-inverse-fg, var(--vir-red-behind-fg-small-body-bg, var(--vira-red-800, #82211A)))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -11917,7 +11917,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vir-red-behind-fg-small-body-bg, var(--vira-red-1000, #43130D))"
+                            "default": "var(--vir-red-behind-fg-small-body-bg, var(--vira-red-800, #82211A))"
                         },
                         "background": {
                             "name": {
@@ -11942,7 +11942,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-1000, #43130D)",
+                                "cssText": "var(--vira-red-800, #82211A)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -12011,7 +12011,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-behind-fg-non-body-inverse-fg, var(--vir-red-behind-fg-non-body-bg, var(--vira-red-600, #E2322C)))",
+                                "cssText": "var(--vir-red-behind-fg-non-body-inverse-fg, var(--vir-red-behind-fg-non-body-bg, var(--vira-red-500, #FF564A)))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -12019,7 +12019,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vir-red-behind-fg-non-body-bg, var(--vira-red-600, #E2322C))"
+                            "default": "var(--vir-red-behind-fg-non-body-bg, var(--vira-red-500, #FF564A))"
                         },
                         "background": {
                             "name": {
@@ -12044,7 +12044,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-600, #E2322C)",
+                                "cssText": "var(--vira-red-500, #FF564A)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -12164,7 +12164,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-behind-fg-decoration-inverse-fg, var(--vir-red-behind-fg-decoration-bg, var(--vira-red-350, #FFC1B8)))",
+                                "cssText": "var(--vir-red-behind-fg-decoration-inverse-fg, var(--vir-red-behind-fg-decoration-bg, var(--vira-red-300, #FFD1CB)))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -12172,7 +12172,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vir-red-behind-fg-decoration-bg, var(--vira-red-350, #FFC1B8))"
+                            "default": "var(--vir-red-behind-fg-decoration-bg, var(--vira-red-300, #FFD1CB))"
                         },
                         "background": {
                             "name": {
@@ -12197,7 +12197,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-350, #FFC1B8)",
+                                "cssText": "var(--vira-red-300, #FFD1CB)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -12431,7 +12431,7 @@ export default {
                             },
                             "value": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vir-red-on-self-body-inverse-fg, var(--vir-red-on-self-body-bg, var(--vira-red-750, #9E231D)))",
+                                "cssText": "var(--vir-red-on-self-body-inverse-fg, var(--vir-red-on-self-body-bg, var(--vira-red-800, #82211A)))",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -12439,7 +12439,7 @@ export default {
                                 ]
                             },
                             "syntax": "*",
-                            "default": "var(--vir-red-on-self-body-bg, var(--vira-red-750, #9E231D))"
+                            "default": "var(--vir-red-on-self-body-bg, var(--vira-red-800, #82211A))"
                         },
                         "background": {
                             "name": {
@@ -12470,7 +12470,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-750, #9E231D)",
+                                "cssText": "var(--vira-red-800, #82211A)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -12842,7 +12842,7 @@ export default {
                         "vir-red-foreground-small-body": {
                             "foreground": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-250, #FFDCD8)",
+                                "cssText": "var(--vira-red-200, #FFE4E1)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -12856,7 +12856,7 @@ export default {
                         "vir-red-foreground-body": {
                             "foreground": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-350, #FFC1B8)",
+                                "cssText": "var(--vira-red-300, #FFD1CB)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -12912,7 +12912,7 @@ export default {
                         "vir-red-foreground-decoration": {
                             "foreground": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-750, #9E231D)",
+                                "cssText": "var(--vira-red-700, #BB2520)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -12926,7 +12926,7 @@ export default {
                         "vir-red-foreground-invisible": {
                             "foreground": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-1000, #43130D)",
+                                "cssText": "var(--vira-red-800, #82211A)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -12971,7 +12971,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-250, #FFDCD8)",
+                                "cssText": "var(--vira-red-200, #FFE4E1)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -12985,7 +12985,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-350, #FFC1B8)",
+                                "cssText": "var(--vira-red-300, #FFD1CB)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -13027,7 +13027,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-650, #D02C27)",
+                                "cssText": "var(--vira-red-600, #E2322C)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -13041,7 +13041,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-750, #9E231D)",
+                                "cssText": "var(--vira-red-700, #BB2520)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -13055,7 +13055,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-1000, #43130D)",
+                                "cssText": "var(--vira-red-900, #611710)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -13097,7 +13097,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-1000, #43130D)",
+                                "cssText": "var(--vira-red-800, #82211A)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -13125,7 +13125,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-600, #E2322C)",
+                                "cssText": "var(--vira-red-500, #FF564A)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -13167,7 +13167,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-350, #FFC1B8)",
+                                "cssText": "var(--vira-red-300, #FFD1CB)",
                                 "_strings": [
                                     "var(",
                                     ", ",
@@ -13255,7 +13255,7 @@ export default {
                             },
                             "background": {
                                 "_$cssResult$": true,
-                                "cssText": "var(--vira-red-750, #9E231D)",
+                                "cssText": "var(--vira-red-800, #82211A)",
                                 "_strings": [
                                     "var(",
                                     ", ",
