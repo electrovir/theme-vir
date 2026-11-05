@@ -1,6 +1,6 @@
 {
     "name": "@theme-vir/element-book",
-    "version": "29.0.2",
+    "version": "29.0.3",
     "description": "Element Book integration for theme-vir.",
     "homepage": "https://electrovir.github.io/theme-vir",
     "bugs": {
@@ -35,7 +35,7 @@
         "@augment-vir/common": "^32.7.0",
         "@electrovir/color": "^2.0.0",
         "lit-css-vars": "^3.6.3",
-        "theme-vir": "^29.0.2",
+        "theme-vir": "^29.0.3",
         "type-fest": "^5.10.0"
     },
     "devDependencies": {

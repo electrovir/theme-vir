@@ -57,6 +57,27 @@ function getRawColor(value: string): string {
 }
 
 /**
+ * Sets every one of the theme's CSS vars to its own default value. Without this, vars set further
+ * up the page (like by a global theme picker) change how the theme's colors render.
+ */
+function buildPinnedThemeCss(theme: Readonly<ColorTheme>) {
+    return unsafeCSS(
+        [
+            ...Object.values(theme.colors),
+            ...Object.values(theme.inverse),
+        ]
+            .flatMap((themeColor) => {
+                return [
+                    themeColor.foreground,
+                    themeColor.background,
+                ];
+            })
+            .map((cssVar) => `${cssVar.name}: ${cssVar.default};`)
+            .join('\n'),
+    );
+}
+
+/**
  * How {@link createColorThemeBookPages} arranges each color group's colors.
  *
  * @category Internal
@@ -333,7 +354,12 @@ export function createColorThemeBookPages({
                 });
 
                 return html`
-                    <div class="lines ${layout} ${controls['Contrast Details'] ? '' : 'minimal'}">
+                    <div
+                        class="lines ${layout} ${controls['Contrast Details'] ? '' : 'minimal'}"
+                        style=${css`
+                            ${buildPinnedThemeCss(currentTheme)}
+                        `}
+                    >
                         ${lines.map((line = []) => {
                             return html`
                                 <div class="line">${buildColorTemplates(line)}</div>

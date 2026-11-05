@@ -1,6 +1,6 @@
 {
     "name": "@electrovir/theme-vir-mono-repo",
-    "version": "29.0.2",
+    "version": "29.0.3",
     "private": true,
     "repository": {
         "type": "git",
