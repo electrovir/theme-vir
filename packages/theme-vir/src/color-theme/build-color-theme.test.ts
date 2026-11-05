@@ -1,4 +1,5 @@
 import {assert} from '@augment-vir/assert';
+import {getObjectTypedEntries} from '@augment-vir/common';
 import {assertSnapshot, describe, it} from '@augment-vir/test';
 import {css, unsafeCSS} from 'element-vir';
 import {defineCssVars} from 'lit-css-vars';
@@ -53,6 +54,74 @@ describe(buildColorTheme.name, () => {
         });
 
         await assertSnapshot(testContext, theme);
+    });
+
+    it('keeps the extreme pairs apart from their neighbors', () => {
+        const theme = buildColorTheme(colorPalette);
+        const collisions = [
+            theme.defaultLight.colors,
+            theme.darkOverride.asTheme.colors,
+        ].flatMap((colors) => {
+            return getObjectTypedEntries(colors)
+                .filter(([name]) => /-(highest|lowest)-contrast$/.test(name))
+                .filter(
+                    ([
+                        name,
+                        color,
+                    ]) => {
+                        const neighborName = name
+                            .replace(/highest-contrast$/, 'small-body')
+                            .replace(
+                                /lowest-contrast$/,
+                                'invisible',
+                            ) satisfies string as typeof name;
+
+                        return (
+                            JSON.stringify(colors[neighborName]?.init) ===
+                            JSON.stringify(color.init)
+                        );
+                    },
+                )
+                .map(([name]) => name);
+        });
+
+        assert.isEmpty(collisions);
+    });
+
+    it('keeps on-self backgrounds lighter than their text in light mode and darker in dark mode', () => {
+        const theme = buildColorTheme(colorPalette);
+        function findStep(value: unknown) {
+            return Number(String(value).match(/vira-red-(\d+)/)?.[1]);
+        }
+        const wrongSide = [
+            {
+                colors: theme.defaultLight.colors,
+                isDarkMode: false,
+            },
+            {
+                colors: theme.darkOverride.asTheme.colors,
+                isDarkMode: true,
+            },
+        ].flatMap(({colors, isDarkMode}) => {
+            return getObjectTypedEntries(colors)
+                .filter(([name]) => name.includes('-on-self-'))
+                .filter(
+                    ([
+                        ,
+                        color,
+                    ]) => {
+                        const foregroundStep = findStep(color.init.foreground);
+                        const backgroundStep = findStep(color.init.background);
+
+                        return !(isDarkMode
+                            ? backgroundStep > foregroundStep
+                            : backgroundStep < foregroundStep);
+                    },
+                )
+                .map(([name]) => name);
+        });
+
+        assert.isEmpty(wrongSide);
     });
 
     it('uses the given on-self foreground step', () => {

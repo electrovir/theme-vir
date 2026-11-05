@@ -1,5 +1,6 @@
 import {check} from '@augment-vir/assert';
-import {groupArrayBy, type PartialWithUndefined} from '@augment-vir/common';
+import {getEnumValues, groupArrayBy, type PartialWithUndefined} from '@augment-vir/common';
+import {ContrastLevelName, type ColorPair} from '@electrovir/color';
 import {
     BookPageControlType,
     defineBookPage,
@@ -7,12 +8,32 @@ import {
     type BookPage,
     type DefineExampleCallback,
 } from 'element-book';
-import {css, html, listen, nothing} from 'element-vir';
-import {generateThemeCode, type ColorTheme, type ColorThemeOverride} from 'theme-vir';
+import {css, html, listen, nothing, unsafeCSS} from 'element-vir';
+import {
+    ExtremeContrastLevel,
+    generateThemeCode,
+    type ColorTheme,
+    type ColorThemeOverride,
+} from 'theme-vir';
 import {type EmptyObject} from 'type-fest';
 import {ViraColorPair} from 'vira';
 
 const noneOverridesSelectionValue = 'None';
+
+const contrastLevelSuffixes = [
+    ...getEnumValues(ExtremeContrastLevel),
+    ...getEnumValues(ContrastLevelName),
+]
+    .map((level) => `-${level}`)
+    /** Longest first so `-non-body` is matched before `-body`. */
+    .toSorted((first, second) => second.length - first.length);
+
+/** Strips the contrast level suffix so all contrast levels of one color section share a key. */
+function getColorSectionName(themeColorName: string) {
+    const suffix = contrastLevelSuffixes.find((suffix) => themeColorName.endsWith(suffix));
+
+    return suffix ? themeColorName.slice(0, -suffix.length) : themeColorName;
+}
 
 /**
  * Create multiple element-book pages to showcase a theme its overrides (if any).
@@ -28,11 +49,14 @@ export function createColorThemeBookPages({
     useVerticalLayout,
     prefixGroupByCount = 2,
     hideCopyCode,
+    startMinimal,
 }: {
     title: string;
     theme: Readonly<ColorTheme>;
 } & PartialWithUndefined<{
     hideCopyCode: boolean;
+    /** Sets the initial value of the "Minimal" checkbox, which shows each color as a small "A". */
+    startMinimal: boolean;
     parent: Readonly<BookPage>;
     hideInverseColors: boolean;
     overrides: ReadonlyArray<Readonly<ColorThemeOverride>>;
@@ -45,6 +69,10 @@ export function createColorThemeBookPages({
     prefixGroupByCount: number;
 }>) {
     const themeControls = {
+        Minimal: definePageControl({
+            controlType: BookPageControlType.Checkbox,
+            initValue: !!startMinimal,
+        }),
         'Show Var Names': definePageControl({
             controlType: BookPageControlType.Checkbox,
             initValue: false,
@@ -99,6 +127,17 @@ export function createColorThemeBookPages({
             throw new Error(`No theme color found by name '${themeColorName}'`);
         }
 
+        const inverseColor = hideInverseColors ? undefined : inverseThemeColor;
+
+        if (controls.Minimal) {
+            return html`
+                <div class="with-inverse">
+                    ${buildMinimalColorTemplate(themeColor)}
+                    ${inverseColor ? buildMinimalColorTemplate(inverseColor) : nothing}
+                </div>
+            `;
+        }
+
         const normalTemplate = html`
             <${ViraColorPair.assign({
                 color: themeColor,
@@ -108,8 +147,6 @@ export function createColorThemeBookPages({
                 fontWeight: 400,
             })}></${ViraColorPair}>
         `;
-
-        const inverseColor = hideInverseColors ? undefined : inverseThemeColor;
 
         const inverseTemplate = inverseColor
             ? html`
@@ -125,6 +162,24 @@ export function createColorThemeBookPages({
 
         return html`
             <div class="with-inverse">${normalTemplate}${inverseTemplate}</div>
+        `;
+    }
+
+    function buildMinimalColorTemplate(color: Readonly<ColorPair>) {
+        return html`
+            <div
+                class="minimal-color"
+                title=${[
+                    color.foreground.name,
+                    color.background.name,
+                ].join('\n')}
+                style=${css`
+                    color: ${unsafeCSS(color.foreground.default)};
+                    background: ${unsafeCSS(color.background.default)};
+                `}
+            >
+                A
+            </div>
         `;
     }
 
@@ -172,6 +227,27 @@ export function createColorThemeBookPages({
                             flex-direction: column;
                             gap: 4px;
                         }
+
+                        .minimal-sections {
+                            display: flex;
+                            gap: 4px;
+                        }
+
+                        .minimal-section {
+                            display: flex;
+                            flex-direction: column;
+                            gap: 4px;
+                        }
+
+                        .minimal-color {
+                            display: flex;
+                            justify-content: center;
+                            font-size: 20px;
+                            font-weight: bold;
+                            padding: 2px 8px;
+                            border: 1px solid #ccc;
+                            border-radius: 4px;
+                        }
                     `,
                     render({controls}) {
                         const selectedOverride: ColorThemeOverride | undefined =
@@ -184,16 +260,34 @@ export function createColorThemeBookPages({
 
                         const currentTheme = selectedOverride?.asTheme || defaultTheme;
 
+                        function buildColorTemplates(themeColorNames: ReadonlyArray<string>) {
+                            return themeColorNames.map((themeColorName) => {
+                                return buildThemeColorTemplate({
+                                    controls,
+                                    theme: currentTheme,
+                                    themeColorName,
+                                });
+                            });
+                        }
+
+                        if (controls.Minimal) {
+                            const sections = Object.values(
+                                groupArrayBy(group, getColorSectionName),
+                            ).map((section) => {
+                                return html`
+                                    <div class="minimal-section">
+                                        ${buildColorTemplates(section || [])}
+                                    </div>
+                                `;
+                            });
+
+                            return html`
+                                <div class="minimal-sections">${sections}</div>
+                            `;
+                        }
+
                         return html`
-                            <div class="theme-wrapper">
-                                ${group.map((entry) => {
-                                    return buildThemeColorTemplate({
-                                        controls,
-                                        theme: currentTheme,
-                                        themeColorName: entry,
-                                    });
-                                })}
-                            </div>
+                            <div class="theme-wrapper">${buildColorTemplates(group)}</div>
                         `;
                     },
                 });

@@ -80,6 +80,7 @@ export function createColorPaletteBookPages({
     includeContrast,
     includeTheme,
     useVerticalTheme,
+    startMinimalTheme,
     options,
 }: {
     title: string;
@@ -89,6 +90,8 @@ export function createColorPaletteBookPages({
     includeContrast: boolean;
     includeTheme: boolean;
     useVerticalTheme: boolean;
+    /** Sets the initial value of the theme pages' "Minimal" checkbox. */
+    startMinimalTheme: boolean;
     options: Readonly<BuildLowLevelColorThemeOptions>;
 }>): BookPage[] {
     const colorGroups = groupColors(colors);
@@ -329,6 +332,7 @@ export function createColorPaletteBookPages({
             theme: generatedTheme.defaultLight,
             hideInverseColors: true,
             useVerticalLayout: useVerticalTheme,
+            startMinimal: startMinimalTheme,
             prefixGroupByCount: 2,
             overrides: [generatedTheme.darkOverride],
         });

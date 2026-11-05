@@ -297,6 +297,7 @@ const maxContrast = 106;
  * Palette colors whose step suffix is a multiple of 100 are preferred over in-between steps. Among
  * the remaining candidates, on-self pairs pick the lowest contrast (so their tints stay as light as
  * the level allows) and all other pairs pick the contrast closest to 40% of the way up the level.
+ * `excludedColorString` is only picked when it is the sole palette color in the level.
  *
  * @returns `undefined` if no palette color reaches the desired level.
  */
@@ -305,6 +306,7 @@ function findColorInContrastLevel({
     desiredContrastLevel,
     paletteColors,
     isSelfContrast,
+    excludedColorString,
 }: Readonly<{
     comparison: Readonly<
         | {foreground: string; background: ReadonlyArray<string>}
@@ -313,6 +315,7 @@ function findColorInContrastLevel({
     desiredContrastLevel: ContrastLevelName;
     paletteColors: Readonly<Partial<Record<string, PaletteColor>>>;
     isSelfContrast: boolean;
+    excludedColorString?: string | undefined;
 }>): string | undefined {
     const levelIndex = orderedContrastLevelNames.indexOf(desiredContrastLevel);
     const levelMin = contrastLevelNameMap[desiredContrastLevel].min;
@@ -326,7 +329,7 @@ function findColorInContrastLevel({
           ? comparison.background
           : [];
 
-    const candidates = filterMap(
+    const levelCandidates = filterMap(
         paletteSide,
         (candidate) => {
             const foreground = check.isString(comparison.foreground)
@@ -352,6 +355,10 @@ function findColorInContrastLevel({
         },
         check.isTruthy,
     );
+    const allowedCandidates = levelCandidates.filter(
+        (candidate) => candidate.color !== excludedColorString,
+    );
+    const candidates = allowedCandidates.length ? allowedCandidates : levelCandidates;
     const wholeHundredSteps = candidates.filter(
         (candidate) => Number(paletteColors[candidate.color]?.suffix) % 100 === 0,
     );
@@ -486,16 +493,27 @@ export function buildColorTheme(
                 };
             });
 
-            /** Pre-computed contrast-against-white per color. Higher value = darker shade. */
+            /**
+             * Pre-computed darkness per color: contrast against white minus contrast against black.
+             * Higher value = darker shade. APCA clips low contrast to 0, so either measure alone
+             * ties the palette's lightest (or darkest) steps.
+             */
             const lightnessProxies = arrayToObject(colorStrings, (colorString) => {
                 return {
                     key: colorString,
-                    value: Math.abs(
-                        calculateContrast({
-                            foreground: colorString,
-                            background: '#ffffff',
-                        }).contrast,
-                    ),
+                    value:
+                        Math.abs(
+                            calculateContrast({
+                                foreground: colorString,
+                                background: '#ffffff',
+                            }).contrast,
+                        ) -
+                        Math.abs(
+                            calculateContrast({
+                                foreground: colorString,
+                                background: '#000000',
+                            }).contrast,
+                        ),
                 };
             });
 
@@ -569,6 +587,18 @@ export function buildColorTheme(
              * when no tint reaches the desired level with it, steps toward more contrast (darker in
              * light mode, lighter in dark mode) until one does.
              */
+            /**
+             * Palette colors on the tint side of an on-self foreground: lighter than it in light
+             * mode, darker in dark mode. Keeps every on-self row's background on the same side of
+             * its text so the rows progress steadily toward the text color.
+             */
+            function findTintColors(foreground: string, isDarkMode: boolean) {
+                const foregroundProxy = lightnessProxies[foreground] ?? 0;
+                return colorStrings.filter((color) => {
+                    const proxy = lightnessProxies[color] ?? 0;
+                    return isDarkMode ? proxy > foregroundProxy : proxy < foregroundProxy;
+                });
+            }
             function findCrossSelfForeground({
                 startColorString,
                 isDarkMode,
@@ -597,7 +627,7 @@ export function buildColorTheme(
                         return findColorInContrastLevel({
                             comparison: {
                                 foreground,
-                                background: colorStrings,
+                                background: findTintColors(foreground, isDarkMode),
                             },
                             desiredContrastLevel,
                             paletteColors: colorByDefault,
@@ -606,26 +636,53 @@ export function buildColorTheme(
                     }) || startColorString
                 );
             }
+            /**
+             * The highest contrast on-self pair puts the color's opposite end on its extreme tint
+             * so that it never repeats the small-body pair. The lowest contrast on-self pair uses
+             * the foreground that reaches the highest level.
+             */
+            function findExtremeSelfForeground({
+                isDarkMode,
+                isHighestContrast,
+            }: Readonly<{
+                isDarkMode: boolean;
+                isHighestContrast: boolean;
+            }>) {
+                return isHighestContrast
+                    ? isDarkMode
+                        ? lightestColorString
+                        : darkestColorString
+                    : findCrossSelfForeground({
+                          startColorString: isDarkMode ? darkSelfFgString : lightSelfFgString,
+                          isDarkMode,
+                          desiredContrastLevel: ContrastLevelName.SmallBodyText,
+                      });
+            }
             allCrosses.forEach((cross) => {
                 const isExtremeCross =
                     cross.contrast === ExtremeContrastLevel.HighestContrast ||
                     cross.contrast === ExtremeContrastLevel.LowestContrast;
+                const isSelfCross =
+                    cross.crossWith === 'color-on-self-light-mode' ||
+                    cross.crossWith === 'color-on-self-dark-mode';
                 const startSelfFgString =
                     cross.crossWith === 'color-on-self-light-mode'
                         ? lightSelfFgString
                         : darkSelfFgString;
-                /** Extreme on-self crosses use the foreground that reaches the highest level. */
-                const crossSelfFgString =
-                    cross.crossWith === 'color-on-self-light-mode' ||
-                    cross.crossWith === 'color-on-self-dark-mode'
-                        ? findCrossSelfForeground({
-                              startColorString: startSelfFgString,
-                              isDarkMode: cross.crossWith === 'color-on-self-dark-mode',
-                              desiredContrastLevel: isExtremeCross
-                                  ? ContrastLevelName.SmallBodyText
-                                  : cross.contrast,
+                const isDarkSelfCross = cross.crossWith === 'color-on-self-dark-mode';
+                const crossSelfFgString = isSelfCross
+                    ? isExtremeCross
+                        ? findExtremeSelfForeground({
+                              isDarkMode: isDarkSelfCross,
+                              isHighestContrast:
+                                  cross.contrast === ExtremeContrastLevel.HighestContrast,
                           })
-                        : startSelfFgString;
+                        : findCrossSelfForeground({
+                              startColorString: startSelfFgString,
+                              isDarkMode: isDarkSelfCross,
+                              desiredContrastLevel: cross.contrast,
+                          })
+                    : startSelfFgString;
                 const comparison =
                     cross.crossWith === 'color-in-foreground-light-mode'
                         ? {
@@ -637,38 +694,33 @@ export function buildColorTheme(
                                 foreground: colorStrings,
                                 background: defaultForegroundString,
                             }
-                          : cross.crossWith === 'color-on-self-dark-mode'
+                          : isSelfCross
                             ? {
                                   foreground: crossSelfFgString,
-                                  background: colorStrings,
+                                  background: findTintColors(crossSelfFgString, isDarkSelfCross),
                               }
-                            : cross.crossWith === 'color-on-self-light-mode'
+                            : cross.crossWith === 'color-behind-bg-light-mode'
                               ? {
-                                    foreground: crossSelfFgString,
+                                    foreground: defaultBackgroundString,
                                     background: colorStrings,
                                 }
-                              : cross.crossWith === 'color-behind-bg-light-mode'
+                              : cross.crossWith === 'color-behind-bg-dark-mode'
                                 ? {
-                                      foreground: defaultBackgroundString,
+                                      foreground: defaultForegroundString,
                                       background: colorStrings,
                                   }
-                                : cross.crossWith === 'color-behind-bg-dark-mode'
+                                : cross.crossWith === 'color-behind-fg-light-mode'
                                   ? {
                                         foreground: defaultForegroundString,
                                         background: colorStrings,
                                     }
-                                  : cross.crossWith === 'color-behind-fg-light-mode'
+                                  : // eslint-disable-next-line @typescript-eslint/no-unnecessary-condition
+                                    cross.crossWith === 'color-behind-fg-dark-mode'
                                     ? {
-                                          foreground: defaultForegroundString,
+                                          foreground: defaultBackgroundString,
                                           background: colorStrings,
                                       }
-                                    : // eslint-disable-next-line @typescript-eslint/no-unnecessary-condition
-                                      cross.crossWith === 'color-behind-fg-dark-mode'
-                                      ? {
-                                            foreground: defaultBackgroundString,
-                                            background: colorStrings,
-                                        }
-                                      : undefined;
+                                    : undefined;
 
                 /** Tracks which default reference each string value in the comparison maps to. */
                 const referencesToDefault =
@@ -714,21 +766,73 @@ export function buildColorTheme(
                     throw new Error(`Forgot to handle crossWith: '${cross.crossWith}'`);
                 }
 
+                /**
+                 * The lowest contrast on-self pair is the tint nearest its text color, never the
+                 * text color itself.
+                 */
+                function findCrossExtremeColor({
+                    extremeComparison,
+                    isHighestContrast,
+                }: Readonly<{
+                    extremeComparison: NonNullable<typeof comparison>;
+                    isHighestContrast: boolean;
+                }>) {
+                    if (isSelfCross && !isHighestContrast) {
+                        const foregroundProxy = lightnessProxies[crossSelfFgString] ?? 0;
+                        return findTintColors(crossSelfFgString, isDarkSelfCross).reduce<
+                            string | undefined
+                        >((nearest, color) => {
+                            return !nearest ||
+                                Math.abs((lightnessProxies[color] ?? 0) - foregroundProxy) <
+                                    Math.abs((lightnessProxies[nearest] ?? 0) - foregroundProxy)
+                                ? color
+                                : nearest;
+                        }, undefined);
+                    }
+                    return resolveExtremeContrastColor({
+                        comparison: extremeComparison,
+                        isHighestContrast,
+                        lightestColorString,
+                        darkestColorString,
+                    });
+                }
+                const neighborExtreme =
+                    cross.contrast === ContrastLevelName.SmallBodyText
+                        ? ExtremeContrastLevel.HighestContrast
+                        : cross.contrast === ContrastLevelName.Invisible
+                          ? ExtremeContrastLevel.LowestContrast
+                          : undefined;
+                /**
+                 * Keeps the small-body and invisible pairs from repeating the highest and lowest
+                 * contrast pairs, which would make the extremes indistinguishable from them.
+                 */
+                const excludedColorString =
+                    neighborExtreme &&
+                    (!isSelfCross ||
+                        crossSelfFgString ===
+                            findExtremeSelfForeground({
+                                isDarkMode: isDarkSelfCross,
+                                isHighestContrast:
+                                    neighborExtreme === ExtremeContrastLevel.HighestContrast,
+                            }))
+                        ? findCrossExtremeColor({
+                              extremeComparison: comparison,
+                              isHighestContrast:
+                                  neighborExtreme === ExtremeContrastLevel.HighestContrast,
+                          })
+                        : undefined;
                 const matchedColorString = isExtremeCross
-                    ? resolveExtremeContrastColor({
-                          comparison,
+                    ? findCrossExtremeColor({
+                          extremeComparison: comparison,
                           isHighestContrast:
                               cross.contrast === ExtremeContrastLevel.HighestContrast,
-                          lightestColorString,
-                          darkestColorString,
                       })
                     : findColorInContrastLevel({
                           comparison,
                           desiredContrastLevel: cross.contrast,
                           paletteColors: colorByDefault,
-                          isSelfContrast:
-                              cross.crossWith === 'color-on-self-light-mode' ||
-                              cross.crossWith === 'color-on-self-dark-mode',
+                          isSelfContrast: isSelfCross,
+                          excludedColorString,
                       });
                 const matchedColor = matchedColorString
                     ? colorByDefault[matchedColorString]
