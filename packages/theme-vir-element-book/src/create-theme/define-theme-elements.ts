@@ -1,3 +1,4 @@
+import {assertWrap} from '@augment-vir/assert';
 import {getEnumValues, getObjectTypedValues, typedObjectFromEntries} from '@augment-vir/common';
 import {css, defineElement, html, unsafeCSS, type HostClass} from 'element-vir';
 import {createFontStyleCss} from './font-css.js';
@@ -123,10 +124,10 @@ function defineHeadingElement<TagPrefix extends string>(
                 ${unsafeCSS(
                     hostClassValues
                         .map((hostClass) => {
-                            // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
-                            const headingLevel = String(hostClass.name)
-                                .split('-')
-                                .slice(-1)[0]! as HeadingLevel;
+                            const headingLevel = assertWrap.isEnumValue(
+                                String(hostClass.name).split('-').at(-1),
+                                HeadingLevel,
+                            );
                             return css`
                                 ${hostClass.selector} {
                                     ${createFontStyleCss(options.font.headings[headingLevel])}
