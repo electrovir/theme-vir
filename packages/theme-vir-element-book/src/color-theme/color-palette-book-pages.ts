@@ -13,8 +13,9 @@ import {
     type PaletteColor,
 } from 'theme-vir';
 import {type RequireExactlyOne} from 'type-fest';
-import {noNativeSpacing, ViraColorPair, viraTheme} from 'vira';
-import {createColorThemeBookPages} from './color-theme-book-pages.js';
+import {noNativeSpacing, tooltip, viraTheme} from 'vira';
+import {createColorThemeBookPages, type ColorThemeBookLayout} from './color-theme-book-pages.js';
+import {ThemeVirColorPair} from './theme-vir-color-pair.element.js';
 
 type ContrastCell = {
     title: string;
@@ -79,8 +80,8 @@ export function createColorPaletteBookPages({
     title,
     includeContrast,
     includeTheme,
-    useVerticalTheme,
-    startMinimalTheme,
+    startThemeContrastDetails,
+    startThemeLayout,
     options,
 }: {
     title: string;
@@ -89,9 +90,10 @@ export function createColorPaletteBookPages({
     parent: Readonly<BookPage>;
     includeContrast: boolean;
     includeTheme: boolean;
-    useVerticalTheme: boolean;
-    /** Sets the initial value of the theme pages' "Minimal" checkbox. */
-    startMinimalTheme: boolean;
+    /** Sets the initial value of the theme pages' "Contrast Details" checkbox. */
+    startThemeContrastDetails: boolean;
+    /** Sets the initial value of the theme pages' "Layout" dropdown. */
+    startThemeLayout: ColorThemeBookLayout;
     options: Readonly<BuildLowLevelColorThemeOptions>;
 }>): BookPage[] {
     const colorGroups = groupColors(colors);
@@ -160,6 +162,12 @@ export function createColorPaletteBookPages({
                             margin-left: 1ch;
                         }
                     }
+
+                    .color-tooltip {
+                        display: flex;
+                        flex-direction: column;
+                        font-family: monospace;
+                    }
                 `,
                 render() {
                     return Object.entries(colorGroups).map(
@@ -175,6 +183,12 @@ export function createColorPaletteBookPages({
                                             <div class="swatch-wrapper">
                                                 <div
                                                     class="swatch"
+                                                    ${tooltip(html`
+                                                        <div class="color-tooltip">
+                                                            <span>${color.cssVarName}</span>
+                                                            <span>${color.definition.default}</span>
+                                                        </div>
+                                                    `)}
                                                     style=${css`
                                                         background-color: ${unsafeCSS(
                                                             color.definition.default,
@@ -261,7 +275,7 @@ export function createColorPaletteBookPages({
                                         return html`
                                             <td>
                                                 <p class="darkness-level">${color.suffix}</p>
-                                                <${ViraColorPair.assign({
+                                                <${ThemeVirColorPair.assign({
                                                     color: {
                                                         background:
                                                             cell.background || color.definition,
@@ -272,7 +286,7 @@ export function createColorPaletteBookPages({
                                                     showVarNames: false,
                                                     showContrast: true,
                                                     fontWeight: cell.fontWeight,
-                                                })}></${ViraColorPair}>
+                                                })}></${ThemeVirColorPair}>
                                             </td>
                                         `;
                                     });
@@ -331,8 +345,8 @@ export function createColorPaletteBookPages({
             title: 'Theme (auto)',
             theme: generatedTheme.defaultLight,
             hideInverseColors: true,
-            useVerticalLayout: useVerticalTheme,
-            startMinimal: startMinimalTheme,
+            startContrastDetails: startThemeContrastDetails,
+            startLayout: startThemeLayout,
             prefixGroupByCount: 2,
             overrides: [generatedTheme.darkOverride],
         });

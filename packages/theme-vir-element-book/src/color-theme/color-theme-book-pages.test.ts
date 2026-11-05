@@ -24,37 +24,24 @@ const testThemeOverride = defineColorThemeOverride(testTheme, 'Dark', {
 });
 
 describe(createColorThemeBookPages.name, () => {
-    it('creates default and override theme pages', () => {
+    it('creates a single theme page', () => {
         const pages = createColorThemeBookPages({
             title: 'Colors',
             theme: testTheme,
             overrides: [testThemeOverride],
-            useVerticalLayout: true,
         });
 
         assert.deepEquals(
-            pages.map(({parent, title, useVerticalExamples}) => {
+            pages.map(({parent, title}) => {
                 return {
                     parentTitle: parent?.title,
                     title,
-                    useVerticalExamples,
                 };
             }),
             [
                 {
                     parentTitle: undefined,
                     title: 'Colors',
-                    useVerticalExamples: false,
-                },
-                {
-                    parentTitle: 'Colors',
-                    title: 'Default',
-                    useVerticalExamples: true,
-                },
-                {
-                    parentTitle: 'Colors',
-                    title: 'Dark',
-                    useVerticalExamples: true,
                 },
             ],
         );

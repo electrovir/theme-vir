@@ -1,6 +1,6 @@
-import {check} from '@augment-vir/assert';
+import {check, checkWrap} from '@augment-vir/assert';
 import {getEnumValues, groupArrayBy, type PartialWithUndefined} from '@augment-vir/common';
-import {ContrastLevelName, type ColorPair} from '@electrovir/color';
+import {Color, ContrastLevelName, type ColorPair} from '@electrovir/color';
 import {
     BookPageControlType,
     defineBookPage,
@@ -16,7 +16,8 @@ import {
     type ColorThemeOverride,
 } from 'theme-vir';
 import {type EmptyObject} from 'type-fest';
-import {ViraColorPair} from 'vira';
+import {tooltip} from 'vira';
+import {ThemeVirColorPair} from './theme-vir-color-pair.element.js';
 
 const noneOverridesSelectionValue = 'None';
 
@@ -36,6 +37,40 @@ function getColorSectionName(themeColorName: string) {
 }
 
 /**
+ * Resolves a theme color's `var(--name, fallback)` default down to its fallback's hex value.
+ *
+ * Recursion requires this explicit return type.
+ */
+function getRawColor(value: string): string {
+    const trimmed = value.trim();
+    const commaIndex = trimmed.indexOf(',');
+
+    if (trimmed.startsWith('var(') && trimmed.endsWith(')') && commaIndex !== -1) {
+        return getRawColor(trimmed.slice(commaIndex + 1, -1));
+    }
+
+    try {
+        return new Color(trimmed).toFormattedStrings().hexString;
+    } catch {
+        return value;
+    }
+}
+
+/**
+ * How {@link createColorThemeBookPages} arranges each color group's colors.
+ *
+ * @category Internal
+ */
+export enum ColorThemeBookLayout {
+    /** Each color group is a column. */
+    Vertical = 'Vertical',
+    /** Each color group is a row. */
+    Horizontal = 'Horizontal',
+    /** Each color group is a set of columns, one per color section (foreground, behind-bg, etc.). */
+    Table = 'Table',
+}
+
+/**
  * Create multiple element-book pages to showcase a theme its overrides (if any).
  *
  * @category Color Theme
@@ -46,21 +81,29 @@ export function createColorThemeBookPages({
     theme,
     hideInverseColors,
     overrides,
-    useVerticalLayout,
     prefixGroupByCount = 2,
     hideCopyCode,
-    startMinimal,
+    startContrastDetails,
+    startLayout = ColorThemeBookLayout.Horizontal,
 }: {
     title: string;
     theme: Readonly<ColorTheme>;
 } & PartialWithUndefined<{
     hideCopyCode: boolean;
-    /** Sets the initial value of the "Minimal" checkbox, which shows each color as a small "A". */
-    startMinimal: boolean;
+    /**
+     * Sets the initial value of the "Contrast Details" checkbox. When unchecked, each color is
+     * shown as a small "A".
+     */
+    startContrastDetails: boolean;
+    /**
+     * Sets the initial value of the "Layout" dropdown.
+     *
+     * @default ColorThemeBookLayout.Horizontal
+     */
+    startLayout: ColorThemeBookLayout;
     parent: Readonly<BookPage>;
     hideInverseColors: boolean;
     overrides: ReadonlyArray<Readonly<ColorThemeOverride>>;
-    useVerticalLayout: boolean;
     /**
      * The number of CSS variable name prefixes to group colors by.
      *
@@ -69,21 +112,26 @@ export function createColorThemeBookPages({
     prefixGroupByCount: number;
 }>) {
     const themeControls = {
-        Minimal: definePageControl({
-            controlType: BookPageControlType.Checkbox,
-            initValue: !!startMinimal,
-        }),
-        'Show Var Names': definePageControl({
-            controlType: BookPageControlType.Checkbox,
-            initValue: false,
-        }),
-        'Show Contrast Tips': definePageControl({
-            controlType: BookPageControlType.Checkbox,
-            initValue: true,
-        }),
-    };
-
-    const defaultThemeControls = {
+        ...(hideCopyCode
+            ? {}
+            : {
+                  copy: definePageControl({
+                      controlType: BookPageControlType.Custom,
+                      content: html`
+                          <button
+                              ${listen('click', async () => {
+                                  const code = generateThemeCode(theme, {
+                                      paletteVarName: 'viraColorPalette',
+                                      overrides,
+                                  });
+                                  await navigator.clipboard.writeText(code);
+                              })}
+                          >
+                              Copy Code
+                          </button>
+                      `,
+                  }),
+              }),
         'Theme Override': definePageControl({
             controlType: BookPageControlType.Dropdown,
             initValue: noneOverridesSelectionValue,
@@ -100,20 +148,23 @@ export function createColorThemeBookPages({
                 }),
             ],
         }),
+        Layout: definePageControl({
+            controlType: BookPageControlType.Dropdown,
+            initValue: startLayout,
+            options: getEnumValues(ColorThemeBookLayout),
+        }),
+        'Contrast Details': definePageControl({
+            controlType: BookPageControlType.Checkbox,
+            initValue: !!startContrastDetails,
+        }),
     };
-
-    const themeParentPage = defineBookPage({
-        parent,
-        title,
-        controls: themeControls,
-    });
 
     function buildThemeColorTemplate({
         controls,
         theme,
         themeColorName,
     }: {
-        controls: Record<keyof typeof themeControls, boolean>;
+        controls: Record<'Contrast Details', boolean>;
         theme: Readonly<ColorTheme>;
         themeColorName: string;
     }) {
@@ -129,7 +180,7 @@ export function createColorThemeBookPages({
 
         const inverseColor = hideInverseColors ? undefined : inverseThemeColor;
 
-        if (controls.Minimal) {
+        if (!controls['Contrast Details']) {
             return html`
                 <div class="with-inverse">
                     ${buildMinimalColorTemplate(themeColor)}
@@ -139,24 +190,28 @@ export function createColorThemeBookPages({
         }
 
         const normalTemplate = html`
-            <${ViraColorPair.assign({
+            <${ThemeVirColorPair.assign({
                 color: themeColor,
                 showVarValues: true,
-                showVarNames: controls['Show Var Names'],
-                showContrast: controls['Show Contrast Tips'],
+                showVarNames: false,
+                showContrast: true,
                 fontWeight: 400,
-            })}></${ViraColorPair}>
+            })}
+                ${buildColorTooltip(themeColor)}
+            ></${ThemeVirColorPair}>
         `;
 
         const inverseTemplate = inverseColor
             ? html`
-                  <${ViraColorPair.assign({
+                  <${ThemeVirColorPair.assign({
                       color: inverseColor,
                       showVarValues: false,
-                      showVarNames: controls['Show Var Names'],
-                      showContrast: controls['Show Contrast Tips'],
+                      showVarNames: false,
+                      showContrast: true,
                       fontWeight: 400,
-                  })}></${ViraColorPair}>
+                  })}
+                      ${buildColorTooltip(inverseColor)}
+                  ></${ThemeVirColorPair}>
               `
             : nothing;
 
@@ -165,14 +220,20 @@ export function createColorThemeBookPages({
         `;
     }
 
+    function buildColorTooltip(color: Readonly<ColorPair>) {
+        return tooltip(html`
+            <div class="color-tooltip">
+                <span>${color.foreground.name}: ${getRawColor(color.foreground.default)}</span>
+                <span>${color.background.name}: ${getRawColor(color.background.default)}</span>
+            </div>
+        `);
+    }
+
     function buildMinimalColorTemplate(color: Readonly<ColorPair>) {
         return html`
             <div
                 class="minimal-color"
-                title=${[
-                    color.foreground.name,
-                    color.background.name,
-                ].join('\n')}
+                ${buildColorTooltip(color)}
                 style=${css`
                     color: ${unsafeCSS(color.foreground.default)};
                     background: ${unsafeCSS(color.background.default)};
@@ -184,15 +245,9 @@ export function createColorThemeBookPages({
     }
 
     function createThemePageExamples(
-        defineExample: DefineExampleCallback<
-            EmptyObject,
-            | (typeof themeParentPage.controls & typeof defaultThemeControls)
-            | typeof themeParentPage.controls
-        >,
-        defaultTheme: Readonly<ColorTheme>,
-        overrides: ReadonlyArray<Readonly<ColorThemeOverride>> | undefined,
+        defineExample: DefineExampleCallback<EmptyObject, typeof themeControls>,
     ) {
-        const groups = groupArrayBy(Object.keys(defaultTheme.colors), (value) => {
+        const groups = groupArrayBy(Object.keys(theme.colors), (value) => {
             if (prefixGroupByCount) {
                 return value.split('-').slice(0, prefixGroupByCount).join('-');
             } else {
@@ -200,153 +255,109 @@ export function createColorThemeBookPages({
             }
         });
 
-        Object.entries(groups).forEach(
-            ([
-                groupName,
-                group,
-            ]) => {
-                if (!group) {
-                    return;
+        defineExample({
+            title: 'All Colors',
+            styles: css`
+                .lines {
+                    display: flex;
+                    flex-wrap: wrap;
+                    gap: 4px;
+                    align-items: flex-start;
                 }
 
-                defineExample({
-                    title: groupName,
-                    styles: css`
-                        :host {
-                            display: flex;
-                            flex-direction: column;
-                            gap: 4px;
-                        }
+                .line,
+                .with-inverse {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 4px;
+                }
 
-                        .theme-wrapper {
-                            display: contents;
-                        }
+                .line {
+                    align-items: center;
+                }
 
-                        .with-inverse {
-                            display: flex;
-                            flex-direction: column;
-                            gap: 4px;
-                        }
+                .lines.${unsafeCSS(ColorThemeBookLayout.Horizontal)} {
+                    flex-direction: column;
+                    flex-wrap: nowrap;
 
-                        .minimal-sections {
-                            display: flex;
-                            gap: 4px;
-                        }
+                    & .line {
+                        flex-direction: row;
+                    }
+                }
 
-                        .minimal-section {
-                            display: flex;
-                            flex-direction: column;
-                            gap: 4px;
-                        }
+                .lines.minimal {
+                    &,
+                    & .line,
+                    & .with-inverse {
+                        gap: 0;
+                    }
+                }
 
-                        .minimal-color {
-                            display: flex;
-                            justify-content: center;
-                            font-size: 20px;
-                            font-weight: bold;
-                            padding: 2px 8px;
-                            border: 1px solid #ccc;
-                            border-radius: 4px;
-                        }
-                    `,
-                    render({controls}) {
-                        const selectedOverride: ColorThemeOverride | undefined =
-                            ('Theme Override' in controls &&
-                                controls['Theme Override'] &&
-                                overrides?.find(
-                                    (override) => override.name === controls['Theme Override'],
-                                )) ||
-                            undefined;
+                .minimal-color {
+                    display: flex;
+                    justify-content: center;
+                    font-size: 20px;
+                    font-weight: bold;
+                    padding: 2px 8px;
+                }
 
-                        const currentTheme = selectedOverride?.asTheme || defaultTheme;
+                .color-tooltip {
+                    display: flex;
+                    flex-direction: column;
+                    font-family: monospace;
+                }
+            `,
+            render({controls}) {
+                const currentTheme =
+                    overrides?.find((override) => override.name === controls['Theme Override'])
+                        ?.asTheme || theme;
 
-                        function buildColorTemplates(themeColorNames: ReadonlyArray<string>) {
-                            return themeColorNames.map((themeColorName) => {
-                                return buildThemeColorTemplate({
-                                    controls,
-                                    theme: currentTheme,
-                                    themeColorName,
-                                });
-                            });
-                        }
+                const layout =
+                    checkWrap.isEnumValue(controls.Layout, ColorThemeBookLayout) ||
+                    ColorThemeBookLayout.Horizontal;
 
-                        if (controls.Minimal) {
-                            const sections = Object.values(
-                                groupArrayBy(group, getColorSectionName),
-                            ).map((section) => {
-                                return html`
-                                    <div class="minimal-section">
-                                        ${buildColorTemplates(section || [])}
-                                    </div>
-                                `;
-                            });
+                function buildColorTemplates(themeColorNames: ReadonlyArray<string>) {
+                    return themeColorNames.map((themeColorName) => {
+                        return buildThemeColorTemplate({
+                            controls,
+                            theme: currentTheme,
+                            themeColorName,
+                        });
+                    });
+                }
 
-                            return html`
-                                <div class="minimal-sections">${sections}</div>
-                            `;
-                        }
-
-                        return html`
-                            <div class="theme-wrapper">${buildColorTemplates(group)}</div>
-                        `;
-                    },
+                const lines = Object.values(groups).flatMap((group = []) => {
+                    return layout === ColorThemeBookLayout.Table
+                        ? Object.values(groupArrayBy(group, getColorSectionName))
+                        : [group];
                 });
-            },
-        );
-    }
 
-    const descriptionParagraphs = [
-        'Click a color preview to show CSS var names and values.',
-    ];
-
-    const defaultThemePage = defineBookPage({
-        parent: themeParentPage,
-        title: 'Default',
-        descriptionParagraphs,
-        useVerticalExamples: useVerticalLayout,
-        controls: {
-            ...(hideCopyCode
-                ? {}
-                : {
-                      copy: definePageControl({
-                          controlType: BookPageControlType.Custom,
-                          content: html`
-                              <button
-                                  ${listen('click', async () => {
-                                      const code = generateThemeCode(theme, {
-                                          paletteVarName: 'viraColorPalette',
-                                          overrides,
-                                      });
-                                      await navigator.clipboard.writeText(code);
-                                  })}
-                              >
-                                  Copy Code
-                              </button>
-                          `,
-                      }),
-                  }),
-            ...defaultThemeControls,
-        },
-        defineExamples({defineExample}) {
-            createThemePageExamples(defineExample, theme, overrides);
-        },
-    });
-
-    const overridePages = (overrides || []).map((override) => {
-        return defineBookPage({
-            parent: themeParentPage,
-            title: override.name,
-            useVerticalExamples: useVerticalLayout,
-            descriptionParagraphs,
-            defineExamples({defineExample}) {
-                createThemePageExamples(defineExample, override.asTheme, undefined);
+                return html`
+                    <div class="lines ${layout} ${controls['Contrast Details'] ? '' : 'minimal'}">
+                        ${lines.map((line = []) => {
+                            return html`
+                                <div class="line">${buildColorTemplates(line)}</div>
+                            `;
+                        })}
+                    </div>
+                `;
             },
         });
+    }
+
+    const themePage = defineBookPage({
+        parent,
+        title,
+        descriptionParagraphs: [
+            'Hover a color to show its CSS var names and values.',
+        ],
+        controls: themeControls,
+        defineExamples({defineExample}) {
+            createThemePageExamples(defineExample);
+        },
     });
 
     return [
-        themeParentPage,
-        defaultThemePage,
-        ...overridePages,
+        themePage,
     ];
 }
