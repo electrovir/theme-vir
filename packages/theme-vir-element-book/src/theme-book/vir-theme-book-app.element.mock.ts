@@ -1,6 +1,7 @@
 import {ElementBookApp} from 'element-book';
 import {css, defineElement, html} from 'element-vir';
 import {applyColorThemeBookPage} from '../color-theme/apply-color-theme.book.js';
+import {colorElementsBookPages} from '../color-theme/color-elements.book.js';
 import {createColorPaletteBookPages} from '../color-theme/color-palette-book-pages.js';
 import {createColorThemeBookPages} from '../color-theme/color-theme-book-pages.js';
 import {
@@ -51,6 +52,7 @@ export const VirThemeBookApp = defineElement()({
                 includeTheme: true,
             }),
             applyColorThemeBookPage,
+            ...colorElementsBookPages,
         ];
 
         return html`
