@@ -165,6 +165,12 @@ export const defaultLightThemePair: RequiredAndNotNull<NoRefColorInit> = {
 };
 
 /** @category Internal */
+export const defaultDarkThemePair: RequiredAndNotNull<NoRefColorInit> = {
+    background: 'black',
+    foreground: 'white',
+};
+
+/** @category Internal */
 export const defaultContrastLevels: Readonly<ArrayOrSelectParam<ContrastLevelName>> =
     getEnumValues(ContrastLevelName);
 
@@ -387,12 +393,20 @@ export type BuildLowLevelColorThemeOptions = PartialWithUndefined<{
      */
     prefix: string;
     /**
-     * The default theme colors for {@link defineColorTheme}. Defaults to
+     * The light mode page colors: the default theme colors for {@link defineColorTheme}, and the
+     * colors that light mode contrast levels are measured against. Defaults to
      * {@link defaultLightThemePair}.
      *
      * @default defaultLightThemePair
      */
     defaultTheme: RequiredAndNotNull<NoRefColorInit>;
+    /**
+     * The dark mode page colors: the dark override's default colors, and the colors that dark mode
+     * contrast levels are measured against. Defaults to {@link defaultDarkThemePair}.
+     *
+     * @default defaultDarkThemePair
+     */
+    darkTheme: RequiredAndNotNull<NoRefColorInit>;
     /**
      * All font weights to cross colors with. Defaults to {@link defaultContrastLevels}.
      *
@@ -439,6 +453,8 @@ export function buildColorTheme(
         crossContrastLevels = defaultContrastLevels,
         prefix = 'vir',
         onSelfForegroundSteps = {},
+        defaultTheme: lightTheme = defaultLightThemePair,
+        darkTheme = defaultDarkThemePair,
     }: Readonly<BuildLowLevelColorThemeOptions> = {},
 ) {
     const contrastLevels = extractParam<ContrastLevelName>(crossContrastLevels, {
@@ -446,8 +462,8 @@ export function buildColorTheme(
     });
     const colorGroups = groupColors(colorPalette, omittedColorValues);
     const defaultTheme: Readonly<DefaultColorThemeInit> = {
-        background: 'white',
-        foreground: 'black',
+        background: lightTheme.background,
+        foreground: lightTheme.foreground,
         prefix,
     };
 
@@ -475,6 +491,8 @@ export function buildColorTheme(
     });
     const defaultForegroundString: string = noRefColorInitToString(defaultTheme.foreground);
     const defaultBackgroundString: string = noRefColorInitToString(defaultTheme.background);
+    const darkForegroundString: string = noRefColorInitToString(darkTheme.foreground);
+    const darkBackgroundString: string = noRefColorInitToString(darkTheme.background);
 
     Object.entries(colorGroups).forEach(
         ([
@@ -692,7 +710,7 @@ export function buildColorTheme(
                         : cross.crossWith === 'color-in-foreground-dark-mode'
                           ? {
                                 foreground: colorStrings,
-                                background: defaultForegroundString,
+                                background: darkBackgroundString,
                             }
                           : isSelfCross
                             ? {
@@ -706,7 +724,7 @@ export function buildColorTheme(
                                 }
                               : cross.crossWith === 'color-behind-bg-dark-mode'
                                 ? {
-                                      foreground: defaultForegroundString,
+                                      foreground: darkBackgroundString,
                                       background: colorStrings,
                                   }
                                 : cross.crossWith === 'color-behind-fg-light-mode'
@@ -717,7 +735,7 @@ export function buildColorTheme(
                                   : // eslint-disable-next-line @typescript-eslint/no-unnecessary-condition
                                     cross.crossWith === 'color-behind-fg-dark-mode'
                                     ? {
-                                          foreground: defaultBackgroundString,
+                                          foreground: darkForegroundString,
                                           background: colorStrings,
                                       }
                                     : undefined;
@@ -930,10 +948,7 @@ export function buildColorTheme(
     return {
         defaultLight: defaultLightTheme,
         darkOverride: defineColorThemeOverride(defaultLightTheme, 'dark', {
-            defaultOverride: {
-                background: 'black',
-                foreground: 'white',
-            },
+            defaultOverride: darkTheme,
             colorOverrides: darkThemeOverrides,
         }),
     };
