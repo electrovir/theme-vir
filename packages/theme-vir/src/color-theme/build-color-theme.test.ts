@@ -1,6 +1,7 @@
-import {assert} from '@augment-vir/assert';
-import {getObjectTypedEntries} from '@augment-vir/common';
+import {assert, assertWrap} from '@augment-vir/assert';
+import {getEnumValues, getObjectTypedEntries} from '@augment-vir/common';
 import {assertSnapshot, describe, it} from '@augment-vir/test';
+import {ContrastLevelName, calculateContrast} from '@electrovir/color';
 import {css, unsafeCSS} from 'element-vir';
 import {defineCssVars} from 'lit-css-vars';
 import {buildColorTheme} from './build-color-theme.js';
@@ -122,6 +123,82 @@ describe(buildColorTheme.name, () => {
         });
 
         assert.isEmpty(wrongSide);
+    });
+
+    it('measures contrast against the given page colors', () => {
+        const lightTheme = {
+            background: '#FAFAFA',
+            foreground: '#202020',
+        };
+        const darkTheme = {
+            background: '#1E1E1E',
+            foreground: '#EBEBEB',
+        };
+        const theme = buildColorTheme(colorPalette, {
+            defaultTheme: lightTheme,
+            darkTheme,
+        });
+
+        assert.deepEquals(
+            {
+                light: theme.defaultLight.init.default,
+                dark: theme.darkOverride.asTheme.init.default,
+            },
+            {
+                light: {
+                    ...lightTheme,
+                    prefix: 'vir',
+                },
+                dark: {
+                    ...darkTheme,
+                    prefix: 'vir',
+                },
+            },
+        );
+
+        const levelNames: ReadonlyArray<string> = getEnumValues(ContrastLevelName);
+        const outOfLevel = [
+            {
+                colors: theme.defaultLight.colors,
+                pageColors: lightTheme,
+            },
+            {
+                colors: theme.darkOverride.asTheme.colors,
+                pageColors: darkTheme,
+            },
+        ].flatMap(({colors, pageColors}) => {
+            return getObjectTypedEntries(colors).filter(
+                ([
+                    name,
+                    color,
+                ]) => {
+                    const match = name.match(/-(behind-bg|behind-fg|foreground)-([a-z-]+)$/);
+                    const level = match?.[2];
+                    if (!level || !levelNames.includes(level)) {
+                        return false;
+                    }
+                    const fixedColor =
+                        match[1] === 'behind-fg' ? pageColors.foreground : pageColors.background;
+                    const paletteSide = match[1] === 'foreground' ? 'foreground' : 'background';
+                    const paletteColor = color[paletteSide].default.match(/#[0-9A-Fa-f]{6}/)?.[0];
+                    const contrast = calculateContrast(
+                        paletteSide === 'foreground'
+                            ? {
+                                  foreground: assertWrap.isDefined(paletteColor),
+                                  background: fixedColor,
+                              }
+                            : {
+                                  foreground: fixedColor,
+                                  background: assertWrap.isDefined(paletteColor),
+                              },
+                    );
+
+                    return contrast.contrastLevel.name !== level;
+                },
+            );
+        });
+
+        assert.isEmpty(outOfLevel.map(([name]) => name));
     });
 
     it('uses the given on-self foreground step', () => {
